@@ -1,0 +1,47 @@
+2026-03-07 15:16:56,346 - Model - INFO - PARAMETER ...
+2026-03-07 15:16:56,347 - Model - INFO - Namespace(model='pointnet2_sem_seg_msg', batch_size=32, epoch=64, learning_rate=0.001, gpu='0', optimizer='Adam', log_dir='pointnet2_v3', decay_rate=0.0001, npoint=4096, step_size=10, lr_decay=0.7, test_area=5)
+2026-03-07 15:17:22,088 - Model - INFO - The number of training data is: 47623
+2026-03-07 15:17:22,088 - Model - INFO - The number of test data is: 19146
+2026-03-07 15:17:22,153 - Model - INFO - No existing model, starting training from scratch...
+2026-03-07 15:17:23,786 - Model - INFO - **** Epoch 1 (1/64) ****
+2026-03-07 15:17:23,787 - Model - INFO - Learning rate:0.001000
+2026-03-07 15:58:53,837 - Model - INFO - Training mean loss: 0.921354
+2026-03-07 15:58:53,837 - Model - INFO - Training accuracy: 0.731955
+2026-03-07 15:58:53,837 - Model - INFO - Save model...
+2026-03-07 15:58:53,837 - Model - INFO - Saving at log\sem_seg\pointnet2_v3\checkpoints/model.pth
+2026-03-07 15:58:53,877 - Model - INFO - Saving model....
+2026-03-07 15:58:53,988 - Model - INFO - ---- EPOCH 001 EVALUATION ----
+2026-03-07 16:06:31,620 - Model - INFO - eval mean loss: 0.805385
+2026-03-07 16:06:31,620 - Model - INFO - eval point avg class IoU: 0.427332
+2026-03-07 16:06:31,620 - Model - INFO - eval point accuracy: 0.752875
+2026-03-07 16:06:31,620 - Model - INFO - eval point avg class acc: 0.590742
+2026-03-07 16:06:31,620 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.859 
+class floor          weight: 0.198, IoU: 0.952 
+class wall           weight: 0.166, IoU: 0.632 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.037 
+class window         weight: 0.018, IoU: 0.421 
+class door           weight: 0.031, IoU: 0.144 
+class table          weight: 0.031, IoU: 0.532 
+class chair          weight: 0.039, IoU: 0.597 
+class sofa           weight: 0.019, IoU: 0.200 
+class bookcase       weight: 0.003, IoU: 0.474 
+class board          weight: 0.109, IoU: 0.417 
+class clutter        weight: 0.012, IoU: 0.292 
+
+2026-03-07 16:06:31,620 - Model - INFO - Eval mean loss: 0.805385
+2026-03-07 16:06:31,620 - Model - INFO - Eval accuracy: 0.752875
+2026-03-07 16:06:31,620 - Model - INFO - Save model...
+2026-03-07 16:06:31,620 - Model - INFO - Saving at log\sem_seg\pointnet2_v3\checkpoints/best_model.pth
+2026-03-07 16:06:31,667 - Model - INFO - Saving model....
+2026-03-07 16:06:31,667 - Model - INFO - Best mIoU: 0.427332
+2026-03-07 16:06:31,667 - Model - INFO - **** Epoch 2 (2/64) ****
+2026-03-07 16:06:31,667 - Model - INFO - Learning rate:0.001000
+2026-03-07 18:58:47,375 - Model - INFO - PARAMETER ...
+2026-03-07 18:58:47,375 - Model - INFO - Namespace(model='pointnet2_sem_seg_msg', batch_size=32, epoch=64, learning_rate=0.001, gpu='0', optimizer='Adam', log_dir='pointnet2_v3', decay_rate=0.0001, npoint=4096, step_size=10, lr_decay=0.7, test_area=5)
+2026-03-07 18:59:01,352 - Model - INFO - The number of training data is: 47623
+2026-03-07 18:59:01,352 - Model - INFO - The number of test data is: 19146
+2026-03-07 18:59:01,446 - Model - INFO - Use pretrain model
+2026-03-07 18:59:02,307 - Model - INFO - **** Epoch 1 (1/64) ****
+2026-03-07 18:59:02,307 - Model - INFO - Learning rate:0.001000

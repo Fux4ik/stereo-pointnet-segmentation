@@ -1,0 +1,270 @@
+2026-02-03 14:09:18,694 - Model - INFO - PARAMETER ...
+2026-02-03 14:09:18,694 - Model - INFO - Namespace(model='pointnet2_sem_seg', batch_size=64, epoch=50, learning_rate=0.001, gpu='0', optimizer='Adam', log_dir=None, decay_rate=0.0001, npoint=4096, step_size=10, lr_decay=0.7, test_area=5)
+2026-02-03 14:09:18,918 - Model - INFO - The number of training data is: 19130
+2026-02-03 14:09:18,919 - Model - INFO - The number of test data is: 4071
+2026-02-03 14:09:18,934 - Model - INFO - No existing model, starting training from scratch...
+2026-02-03 14:09:19,849 - Model - INFO - **** Epoch 1 (1/50) ****
+2026-02-03 14:09:19,850 - Model - INFO - Learning rate:0.001000
+2026-02-03 14:09:44,212 - Model - INFO - PARAMETER ...
+2026-02-03 14:09:44,212 - Model - INFO - Namespace(model='pointnet2_sem_seg', batch_size=64, epoch=50, learning_rate=0.001, gpu='0', optimizer='Adam', log_dir=None, decay_rate=0.0001, npoint=4096, step_size=10, lr_decay=0.7, test_area=5)
+2026-02-03 14:09:44,419 - Model - INFO - The number of training data is: 19130
+2026-02-03 14:09:44,419 - Model - INFO - The number of test data is: 4071
+2026-02-03 14:09:44,431 - Model - INFO - No existing model, starting training from scratch...
+2026-02-03 14:09:45,131 - Model - INFO - **** Epoch 1 (1/50) ****
+2026-02-03 14:09:45,131 - Model - INFO - Learning rate:0.001000
+2026-02-03 14:18:19,585 - Model - INFO - Training mean loss: 2.000247
+2026-02-03 14:18:19,586 - Model - INFO - Training accuracy: 0.308322
+2026-02-03 14:18:19,586 - Model - INFO - Save model...
+2026-02-03 14:18:19,586 - Model - INFO - Saving at log\sem_seg\2026-02-03_14-09\checkpoints/model.pth
+2026-02-03 14:18:19,622 - Model - INFO - Saving model....
+2026-02-03 14:18:19,632 - Model - INFO - ---- EPOCH 001 EVALUATION ----
+2026-02-03 14:20:40,984 - Model - INFO - eval mean loss: 2.256228
+2026-02-03 14:20:40,984 - Model - INFO - eval point avg class IoU: 0.022801
+2026-02-03 14:20:40,984 - Model - INFO - eval point accuracy: 0.245374
+2026-02-03 14:20:40,984 - Model - INFO - eval point avg class acc: 0.063461
+2026-02-03 14:20:40,984 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.000 
+class car            weight: 0.045, IoU: 0.000 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.211 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.067 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.000 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.177 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 14:20:40,984 - Model - INFO - Eval mean loss: 2.256228
+2026-02-03 14:20:40,985 - Model - INFO - Eval accuracy: 0.245374
+2026-02-03 14:20:40,985 - Model - INFO - Save model...
+2026-02-03 14:20:40,985 - Model - INFO - Saving at log\sem_seg\2026-02-03_14-09\checkpoints/best_model.pth
+2026-02-03 14:20:41,009 - Model - INFO - Saving model....
+2026-02-03 14:20:41,009 - Model - INFO - Best mIoU: 0.022801
+2026-02-03 14:20:41,009 - Model - INFO - **** Epoch 2 (2/50) ****
+2026-02-03 14:20:41,009 - Model - INFO - Learning rate:0.001000
+2026-02-03 14:29:11,804 - Model - INFO - Training mean loss: 1.910175
+2026-02-03 14:29:11,804 - Model - INFO - Training accuracy: 0.328893
+2026-02-03 14:29:11,814 - Model - INFO - ---- EPOCH 002 EVALUATION ----
+2026-02-03 14:33:06,815 - Model - INFO - eval mean loss: 2.422762
+2026-02-03 14:33:06,815 - Model - INFO - eval point avg class IoU: 0.022905
+2026-02-03 14:33:06,816 - Model - INFO - eval point accuracy: 0.245403
+2026-02-03 14:33:06,816 - Model - INFO - eval point avg class acc: 0.063701
+2026-02-03 14:33:06,817 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.000 
+class car            weight: 0.045, IoU: 0.000 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.212 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.068 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.003 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.175 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 14:33:06,817 - Model - INFO - Eval mean loss: 2.422762
+2026-02-03 14:33:06,817 - Model - INFO - Eval accuracy: 0.245403
+2026-02-03 14:33:06,818 - Model - INFO - Save model...
+2026-02-03 14:33:06,818 - Model - INFO - Saving at log\sem_seg\2026-02-03_14-09\checkpoints/best_model.pth
+2026-02-03 14:33:06,876 - Model - INFO - Saving model....
+2026-02-03 14:33:06,876 - Model - INFO - Best mIoU: 0.022905
+2026-02-03 14:33:06,877 - Model - INFO - **** Epoch 3 (3/50) ****
+2026-02-03 14:33:06,877 - Model - INFO - Learning rate:0.001000
+2026-02-03 14:49:38,496 - Model - INFO - Training mean loss: 1.899611
+2026-02-03 14:49:38,497 - Model - INFO - Training accuracy: 0.331392
+2026-02-03 14:49:38,528 - Model - INFO - ---- EPOCH 003 EVALUATION ----
+2026-02-03 14:53:24,061 - Model - INFO - eval mean loss: 2.534166
+2026-02-03 14:53:24,062 - Model - INFO - eval point avg class IoU: 0.021827
+2026-02-03 14:53:24,062 - Model - INFO - eval point accuracy: 0.240563
+2026-02-03 14:53:24,062 - Model - INFO - eval point avg class acc: 0.062796
+2026-02-03 14:53:24,063 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.005 
+class car            weight: 0.045, IoU: 0.000 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.211 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.057 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.000 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.164 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 14:53:24,064 - Model - INFO - Eval mean loss: 2.534166
+2026-02-03 14:53:24,065 - Model - INFO - Eval accuracy: 0.240563
+2026-02-03 14:53:24,065 - Model - INFO - Best mIoU: 0.022905
+2026-02-03 14:53:24,065 - Model - INFO - **** Epoch 4 (4/50) ****
+2026-02-03 14:53:24,066 - Model - INFO - Learning rate:0.001000
+2026-02-03 15:09:27,931 - Model - INFO - Training mean loss: 1.894537
+2026-02-03 15:09:27,932 - Model - INFO - Training accuracy: 0.332762
+2026-02-03 15:09:27,959 - Model - INFO - ---- EPOCH 004 EVALUATION ----
+2026-02-03 15:13:34,903 - Model - INFO - eval mean loss: 2.419236
+2026-02-03 15:13:34,903 - Model - INFO - eval point avg class IoU: 0.025237
+2026-02-03 15:13:34,903 - Model - INFO - eval point accuracy: 0.233184
+2026-02-03 15:13:34,903 - Model - INFO - eval point avg class acc: 0.066980
+2026-02-03 15:13:34,903 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.013 
+class car            weight: 0.045, IoU: 0.069 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.212 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.074 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.000 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.136 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 15:13:34,905 - Model - INFO - Eval mean loss: 2.419236
+2026-02-03 15:13:34,905 - Model - INFO - Eval accuracy: 0.233184
+2026-02-03 15:13:34,905 - Model - INFO - Save model...
+2026-02-03 15:13:34,906 - Model - INFO - Saving at log\sem_seg\2026-02-03_14-09\checkpoints/best_model.pth
+2026-02-03 15:13:35,026 - Model - INFO - Saving model....
+2026-02-03 15:13:35,026 - Model - INFO - Best mIoU: 0.025237
+2026-02-03 15:13:35,026 - Model - INFO - **** Epoch 5 (5/50) ****
+2026-02-03 15:13:35,027 - Model - INFO - Learning rate:0.001000
+2026-02-03 15:30:55,969 - Model - INFO - Training mean loss: 1.891958
+2026-02-03 15:30:55,969 - Model - INFO - Training accuracy: 0.333058
+2026-02-03 15:30:55,994 - Model - INFO - ---- EPOCH 005 EVALUATION ----
+2026-02-03 15:36:36,129 - Model - INFO - eval mean loss: 2.376961
+2026-02-03 15:36:36,129 - Model - INFO - eval point avg class IoU: 0.025743
+2026-02-03 15:36:36,129 - Model - INFO - eval point accuracy: 0.242061
+2026-02-03 15:36:36,131 - Model - INFO - eval point avg class acc: 0.066438
+2026-02-03 15:36:36,131 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.032 
+class car            weight: 0.045, IoU: 0.014 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.211 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.096 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.000 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.163 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 15:36:36,131 - Model - INFO - Eval mean loss: 2.376961
+2026-02-03 15:36:36,131 - Model - INFO - Eval accuracy: 0.242061
+2026-02-03 15:36:36,132 - Model - INFO - Save model...
+2026-02-03 15:36:36,132 - Model - INFO - Saving at log\sem_seg\2026-02-03_14-09\checkpoints/best_model.pth
+2026-02-03 15:36:36,204 - Model - INFO - Saving model....
+2026-02-03 15:36:36,204 - Model - INFO - Best mIoU: 0.025743
+2026-02-03 15:36:36,205 - Model - INFO - **** Epoch 6 (6/50) ****
+2026-02-03 15:36:36,205 - Model - INFO - Learning rate:0.001000
+2026-02-03 15:58:19,946 - Model - INFO - Training mean loss: 1.889262
+2026-02-03 15:58:19,946 - Model - INFO - Training accuracy: 0.333375
+2026-02-03 15:58:19,946 - Model - INFO - Save model...
+2026-02-03 15:58:19,946 - Model - INFO - Saving at log\sem_seg\2026-02-03_14-09\checkpoints/model.pth
+2026-02-03 15:58:20,015 - Model - INFO - Saving model....
+2026-02-03 15:58:20,040 - Model - INFO - ---- EPOCH 006 EVALUATION ----
+2026-02-03 16:03:21,945 - Model - INFO - eval mean loss: 2.107161
+2026-02-03 16:03:21,946 - Model - INFO - eval point avg class IoU: 0.025141
+2026-02-03 16:03:21,946 - Model - INFO - eval point accuracy: 0.256671
+2026-02-03 16:03:21,946 - Model - INFO - eval point avg class acc: 0.065796
+2026-02-03 16:03:21,956 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.015 
+class car            weight: 0.045, IoU: 0.001 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.005, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.214 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.052 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.024 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.196 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 16:03:21,956 - Model - INFO - Eval mean loss: 2.107161
+2026-02-03 16:03:21,956 - Model - INFO - Eval accuracy: 0.256671
+2026-02-03 16:03:21,956 - Model - INFO - Best mIoU: 0.025743
+2026-02-03 16:03:21,956 - Model - INFO - **** Epoch 7 (7/50) ****
+2026-02-03 16:03:21,958 - Model - INFO - Learning rate:0.001000
+2026-02-03 16:20:02,502 - Model - INFO - Training mean loss: 1.886500
+2026-02-03 16:20:02,502 - Model - INFO - Training accuracy: 0.334297
+2026-02-03 16:20:02,526 - Model - INFO - ---- EPOCH 007 EVALUATION ----
+2026-02-03 16:23:39,069 - Model - INFO - eval mean loss: 2.357289
+2026-02-03 16:23:39,069 - Model - INFO - eval point avg class IoU: 0.024743
+2026-02-03 16:23:39,069 - Model - INFO - eval point accuracy: 0.243639
+2026-02-03 16:23:39,070 - Model - INFO - eval point avg class acc: 0.065481
+2026-02-03 16:23:39,070 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.002 
+class car            weight: 0.045, IoU: 0.006 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.001, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.210 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.109 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.001 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.168 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 16:23:39,070 - Model - INFO - Eval mean loss: 2.357289
+2026-02-03 16:23:39,070 - Model - INFO - Eval accuracy: 0.243639
+2026-02-03 16:23:39,071 - Model - INFO - Best mIoU: 0.025743
+2026-02-03 16:23:39,071 - Model - INFO - **** Epoch 8 (8/50) ****
+2026-02-03 16:23:39,071 - Model - INFO - Learning rate:0.001000

@@ -1,0 +1,187 @@
+2026-02-03 05:06:46,009 - Model - INFO - PARAMETER ...
+2026-02-03 05:06:46,009 - Model - INFO - Namespace(model='pointnet2_sem_seg', batch_size=64, epoch=5, learning_rate=0.001, gpu='0', optimizer='Adam', log_dir=None, decay_rate=0.0001, npoint=4096, step_size=10, lr_decay=0.7, test_area=5)
+2026-02-03 05:06:46,248 - Model - INFO - The number of training data is: 19130
+2026-02-03 05:06:46,248 - Model - INFO - The number of test data is: 4071
+2026-02-03 05:06:46,262 - Model - INFO - No existing model, starting training from scratch...
+2026-02-03 05:06:47,128 - Model - INFO - **** Epoch 1 (1/5) ****
+2026-02-03 05:06:47,128 - Model - INFO - Learning rate:0.001000
+2026-02-03 05:16:00,684 - Model - INFO - Training mean loss: 1.989589
+2026-02-03 05:16:00,684 - Model - INFO - Training accuracy: 0.309731
+2026-02-03 05:16:00,684 - Model - INFO - Save model...
+2026-02-03 05:16:00,684 - Model - INFO - Saving at log\sem_seg\2026-02-03_05-06\checkpoints/model.pth
+2026-02-03 05:16:00,716 - Model - INFO - Saving model....
+2026-02-03 05:16:00,727 - Model - INFO - ---- EPOCH 001 EVALUATION ----
+2026-02-03 05:19:04,398 - Model - INFO - eval mean loss: 2.208434
+2026-02-03 05:19:04,398 - Model - INFO - eval point avg class IoU: 0.024471
+2026-02-03 05:19:04,398 - Model - INFO - eval point accuracy: 0.251522
+2026-02-03 05:19:04,399 - Model - INFO - eval point avg class acc: 0.064435
+2026-02-03 05:19:04,399 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.000 
+class car            weight: 0.045, IoU: 0.000 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.209 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.088 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.000 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.192 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 05:19:04,399 - Model - INFO - Eval mean loss: 2.208434
+2026-02-03 05:19:04,399 - Model - INFO - Eval accuracy: 0.251522
+2026-02-03 05:19:04,399 - Model - INFO - Save model...
+2026-02-03 05:19:04,399 - Model - INFO - Saving at log\sem_seg\2026-02-03_05-06\checkpoints/best_model.pth
+2026-02-03 05:19:04,423 - Model - INFO - Saving model....
+2026-02-03 05:19:04,423 - Model - INFO - Best mIoU: 0.024471
+2026-02-03 05:19:04,423 - Model - INFO - **** Epoch 2 (2/5) ****
+2026-02-03 05:19:04,423 - Model - INFO - Learning rate:0.001000
+2026-02-03 05:27:01,320 - Model - INFO - Training mean loss: 1.909824
+2026-02-03 05:27:01,320 - Model - INFO - Training accuracy: 0.328722
+2026-02-03 05:27:01,329 - Model - INFO - ---- EPOCH 002 EVALUATION ----
+2026-02-03 05:29:32,860 - Model - INFO - eval mean loss: 2.488356
+2026-02-03 05:29:32,861 - Model - INFO - eval point avg class IoU: 0.022716
+2026-02-03 05:29:32,861 - Model - INFO - eval point accuracy: 0.237473
+2026-02-03 05:29:32,861 - Model - INFO - eval point avg class acc: 0.063442
+2026-02-03 05:29:32,861 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.002 
+class car            weight: 0.045, IoU: 0.001 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.210 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.083 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.004 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.155 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 05:29:32,861 - Model - INFO - Eval mean loss: 2.488356
+2026-02-03 05:29:32,861 - Model - INFO - Eval accuracy: 0.237473
+2026-02-03 05:29:32,862 - Model - INFO - Best mIoU: 0.024471
+2026-02-03 05:29:32,862 - Model - INFO - **** Epoch 3 (3/5) ****
+2026-02-03 05:29:32,862 - Model - INFO - Learning rate:0.001000
+2026-02-03 05:37:28,795 - Model - INFO - Training mean loss: 1.899754
+2026-02-03 05:37:28,795 - Model - INFO - Training accuracy: 0.331050
+2026-02-03 05:37:28,804 - Model - INFO - ---- EPOCH 003 EVALUATION ----
+2026-02-03 05:39:54,530 - Model - INFO - eval mean loss: 2.214622
+2026-02-03 05:39:54,530 - Model - INFO - eval point avg class IoU: 0.024814
+2026-02-03 05:39:54,530 - Model - INFO - eval point accuracy: 0.254575
+2026-02-03 05:39:54,530 - Model - INFO - eval point avg class acc: 0.065343
+2026-02-03 05:39:54,530 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.011 
+class car            weight: 0.045, IoU: 0.003 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.213 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.058 
+class other-ground   weight: 0.120, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.017 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.194 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 05:39:54,530 - Model - INFO - Eval mean loss: 2.214622
+2026-02-03 05:39:54,530 - Model - INFO - Eval accuracy: 0.254575
+2026-02-03 05:39:54,530 - Model - INFO - Save model...
+2026-02-03 05:39:54,530 - Model - INFO - Saving at log\sem_seg\2026-02-03_05-06\checkpoints/best_model.pth
+2026-02-03 05:39:54,555 - Model - INFO - Saving model....
+2026-02-03 05:39:54,556 - Model - INFO - Best mIoU: 0.024814
+2026-02-03 05:39:54,556 - Model - INFO - **** Epoch 4 (4/5) ****
+2026-02-03 05:39:54,556 - Model - INFO - Learning rate:0.001000
+2026-02-03 05:48:08,893 - Model - INFO - Training mean loss: 1.894282
+2026-02-03 05:48:08,893 - Model - INFO - Training accuracy: 0.332551
+2026-02-03 05:48:08,903 - Model - INFO - ---- EPOCH 004 EVALUATION ----
+2026-02-03 05:50:27,149 - Model - INFO - eval mean loss: 2.048113
+2026-02-03 05:50:27,149 - Model - INFO - eval point avg class IoU: 0.031693
+2026-02-03 05:50:27,149 - Model - INFO - eval point accuracy: 0.334920
+2026-02-03 05:50:27,150 - Model - INFO - eval point avg class acc: 0.068462
+2026-02-03 05:50:27,150 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.005 
+class car            weight: 0.045, IoU: 0.000 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.004, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.225 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.072 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.011 
+class fence          weight: 0.115, IoU: 0.000 
+class vegetation     weight: 0.026, IoU: 0.321 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 05:50:27,150 - Model - INFO - Eval mean loss: 2.048113
+2026-02-03 05:50:27,150 - Model - INFO - Eval accuracy: 0.334920
+2026-02-03 05:50:27,150 - Model - INFO - Save model...
+2026-02-03 05:50:27,150 - Model - INFO - Saving at log\sem_seg\2026-02-03_05-06\checkpoints/best_model.pth
+2026-02-03 05:50:27,174 - Model - INFO - Saving model....
+2026-02-03 05:50:27,174 - Model - INFO - Best mIoU: 0.031693
+2026-02-03 05:50:27,174 - Model - INFO - **** Epoch 5 (5/5) ****
+2026-02-03 05:50:27,174 - Model - INFO - Learning rate:0.001000
+2026-02-03 05:58:27,794 - Model - INFO - Training mean loss: 1.891015
+2026-02-03 05:58:27,794 - Model - INFO - Training accuracy: 0.333831
+2026-02-03 05:58:27,805 - Model - INFO - ---- EPOCH 005 EVALUATION ----
+2026-02-03 06:00:56,310 - Model - INFO - eval mean loss: 2.581165
+2026-02-03 06:00:56,310 - Model - INFO - eval point avg class IoU: 0.022871
+2026-02-03 06:00:56,310 - Model - INFO - eval point accuracy: 0.233720
+2026-02-03 06:00:56,310 - Model - INFO - eval point avg class acc: 0.063729
+2026-02-03 06:00:56,310 - Model - INFO - ------- IoU --------
+class unlabeled      weight: 0.001, IoU: 0.018 
+class car            weight: 0.045, IoU: 0.020 
+class bicycle        weight: 0.063, IoU: 0.000 
+class motorcycle     weight: 0.000, IoU: 0.000 
+class truck          weight: 0.001, IoU: 0.000 
+class other-vehicle  weight: 0.001, IoU: 0.000 
+class person         weight: 0.005, IoU: 0.000 
+class bicyclist      weight: 0.001, IoU: 0.000 
+class motorcyclist   weight: 0.001, IoU: 0.000 
+class road           weight: 0.000, IoU: 0.212 
+class parking        weight: 0.174, IoU: 0.000 
+class sidewalk       weight: 0.011, IoU: 0.060 
+class other-ground   weight: 0.119, IoU: 0.000 
+class building       weight: 0.001, IoU: 0.000 
+class fence          weight: 0.115, IoU: 0.004 
+class vegetation     weight: 0.026, IoU: 0.143 
+class trunk          weight: 0.294, IoU: 0.000 
+class terrain        weight: 0.011, IoU: 0.000 
+class pole           weight: 0.129, IoU: 0.000 
+class traffic-sign   weight: 0.003, IoU: 0.000 
+
+2026-02-03 06:00:56,310 - Model - INFO - Eval mean loss: 2.581165
+2026-02-03 06:00:56,310 - Model - INFO - Eval accuracy: 0.233720
+2026-02-03 06:00:56,311 - Model - INFO - Best mIoU: 0.031693

@@ -1,0 +1,14 @@
+2026-02-03 04:34:14,298 - Model - INFO - PARAMETER ...
+2026-02-03 04:34:14,298 - Model - INFO - Namespace(model='pointnet2_sem_seg', batch_size=16, epoch=32, learning_rate=0.001, gpu='0', optimizer='Adam', log_dir=None, decay_rate=0.0001, npoint=4096, step_size=10, lr_decay=0.7, test_area=5)
+2026-02-03 04:34:14,534 - Model - INFO - The number of training data is: 19130
+2026-02-03 04:34:14,534 - Model - INFO - The number of test data is: 4071
+2026-02-03 04:34:14,548 - Model - INFO - No existing model, starting training from scratch...
+2026-02-03 04:34:15,460 - Model - INFO - **** Epoch 1 (1/32) ****
+2026-02-03 04:34:15,460 - Model - INFO - Learning rate:0.001000
+2026-02-03 04:34:43,431 - Model - INFO - PARAMETER ...
+2026-02-03 04:34:43,431 - Model - INFO - Namespace(model='pointnet2_sem_seg', batch_size=48, epoch=5, learning_rate=0.001, gpu='0', optimizer='Adam', log_dir=None, decay_rate=0.0001, npoint=4096, step_size=10, lr_decay=0.7, test_area=5)
+2026-02-03 04:34:43,643 - Model - INFO - The number of training data is: 19130
+2026-02-03 04:34:43,643 - Model - INFO - The number of test data is: 4071
+2026-02-03 04:34:43,661 - Model - INFO - No existing model, starting training from scratch...
+2026-02-03 04:34:44,378 - Model - INFO - **** Epoch 1 (1/5) ****
+2026-02-03 04:34:44,378 - Model - INFO - Learning rate:0.001000
