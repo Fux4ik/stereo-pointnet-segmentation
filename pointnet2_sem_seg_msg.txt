@@ -1,0 +1,1818 @@
+2026-04-07 10:21:53,080 - Model - INFO - PARAMETER ...
+2026-04-07 10:21:53,080 - Model - INFO - Namespace(model='pointnet2_sem_seg_msg', batch_size=8, epoch=64, learning_rate=0.001, gpu='0', optimizer='Adam', log_dir='pointnet2_v5', decay_rate=0.0001, npoint=4096, step_size=10, lr_decay=0.7, test_area=5)
+2026-04-07 10:22:10,146 - Model - INFO - The number of training data is: 47623
+2026-04-07 10:22:10,147 - Model - INFO - The number of test data is: 19146
+2026-04-07 10:22:10,171 - Model - INFO - No existing model, starting training from scratch...
+2026-04-07 10:22:10,790 - Model - INFO - **** Epoch 1 (1/64) ****
+2026-04-07 10:22:10,790 - Model - INFO - Learning rate:0.001000
+2026-04-07 10:58:00,003 - Model - INFO - Training mean loss: 0.910166
+2026-04-07 10:58:00,003 - Model - INFO - Training accuracy: 0.745232
+2026-04-07 10:58:00,003 - Model - INFO - Save model...
+2026-04-07 10:58:00,003 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-07 10:58:00,054 - Model - INFO - Saving model....
+2026-04-07 10:58:00,552 - Model - INFO - ---- EPOCH 001 EVALUATION ----
+2026-04-07 11:11:42,459 - Model - INFO - eval mean loss: 0.793337
+2026-04-07 11:11:42,460 - Model - INFO - eval point avg class IoU: 0.417965
+2026-04-07 11:11:42,460 - Model - INFO - eval point accuracy: 0.766822
+2026-04-07 11:11:42,460 - Model - INFO - eval point avg class acc: 0.514656
+2026-04-07 11:11:42,460 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.856 
+class floor          weight: 0.198, IoU: 0.967 
+class wall           weight: 0.168, IoU: 0.687 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.011 
+class window         weight: 0.017, IoU: 0.351 
+class door           weight: 0.031, IoU: 0.228 
+class table          weight: 0.030, IoU: 0.622 
+class chair          weight: 0.038, IoU: 0.521 
+class sofa           weight: 0.019, IoU: 0.033 
+class bookcase       weight: 0.003, IoU: 0.414 
+class board          weight: 0.110, IoU: 0.445 
+class clutter        weight: 0.012, IoU: 0.300 
+
+2026-04-07 11:11:42,460 - Model - INFO - Eval mean loss: 0.793337
+2026-04-07 11:11:42,461 - Model - INFO - Eval accuracy: 0.766822
+2026-04-07 11:11:42,461 - Model - INFO - Save model...
+2026-04-07 11:11:42,461 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-07 11:11:42,512 - Model - INFO - Saving model....
+2026-04-07 11:11:42,512 - Model - INFO - Best mIoU: 0.417965
+2026-04-07 11:11:42,512 - Model - INFO - **** Epoch 2 (2/64) ****
+2026-04-07 11:11:42,513 - Model - INFO - Learning rate:0.001000
+2026-04-07 11:47:30,805 - Model - INFO - Training mean loss: 0.605479
+2026-04-07 11:47:30,805 - Model - INFO - Training accuracy: 0.823635
+2026-04-07 11:47:31,310 - Model - INFO - ---- EPOCH 002 EVALUATION ----
+2026-04-07 12:01:12,276 - Model - INFO - eval mean loss: 0.758151
+2026-04-07 12:01:12,276 - Model - INFO - eval point avg class IoU: 0.450986
+2026-04-07 12:01:12,276 - Model - INFO - eval point accuracy: 0.794082
+2026-04-07 12:01:12,277 - Model - INFO - eval point avg class acc: 0.573353
+2026-04-07 12:01:12,277 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.846 
+class floor          weight: 0.198, IoU: 0.969 
+class wall           weight: 0.167, IoU: 0.727 
+class beam           weight: 0.283, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.011 
+class window         weight: 0.018, IoU: 0.441 
+class door           weight: 0.033, IoU: 0.277 
+class table          weight: 0.029, IoU: 0.656 
+class chair          weight: 0.038, IoU: 0.533 
+class sofa           weight: 0.019, IoU: 0.171 
+class bookcase       weight: 0.003, IoU: 0.587 
+class board          weight: 0.109, IoU: 0.280 
+class clutter        weight: 0.012, IoU: 0.365 
+
+2026-04-07 12:01:12,277 - Model - INFO - Eval mean loss: 0.758151
+2026-04-07 12:01:12,277 - Model - INFO - Eval accuracy: 0.794082
+2026-04-07 12:01:12,277 - Model - INFO - Save model...
+2026-04-07 12:01:12,277 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-07 12:01:12,615 - Model - INFO - Saving model....
+2026-04-07 12:01:12,615 - Model - INFO - Best mIoU: 0.450986
+2026-04-07 12:01:12,615 - Model - INFO - **** Epoch 3 (3/64) ****
+2026-04-07 12:01:12,615 - Model - INFO - Learning rate:0.001000
+2026-04-07 12:37:02,982 - Model - INFO - Training mean loss: 0.508552
+2026-04-07 12:37:02,982 - Model - INFO - Training accuracy: 0.848283
+2026-04-07 12:37:03,488 - Model - INFO - ---- EPOCH 003 EVALUATION ----
+2026-04-07 12:50:43,983 - Model - INFO - eval mean loss: 0.768430
+2026-04-07 12:50:43,983 - Model - INFO - eval point avg class IoU: 0.464524
+2026-04-07 12:50:43,983 - Model - INFO - eval point accuracy: 0.781214
+2026-04-07 12:50:43,983 - Model - INFO - eval point avg class acc: 0.572355
+2026-04-07 12:50:43,983 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.093, IoU: 0.878 
+class floor          weight: 0.198, IoU: 0.961 
+class wall           weight: 0.168, IoU: 0.687 
+class beam           weight: 0.280, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.035 
+class window         weight: 0.018, IoU: 0.375 
+class door           weight: 0.031, IoU: 0.213 
+class table          weight: 0.031, IoU: 0.635 
+class chair          weight: 0.039, IoU: 0.653 
+class sofa           weight: 0.019, IoU: 0.324 
+class bookcase       weight: 0.003, IoU: 0.487 
+class board          weight: 0.109, IoU: 0.439 
+class clutter        weight: 0.012, IoU: 0.353 
+
+2026-04-07 12:50:43,983 - Model - INFO - Eval mean loss: 0.768430
+2026-04-07 12:50:43,983 - Model - INFO - Eval accuracy: 0.781214
+2026-04-07 12:50:43,983 - Model - INFO - Save model...
+2026-04-07 12:50:43,983 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-07 12:50:44,311 - Model - INFO - Saving model....
+2026-04-07 12:50:44,312 - Model - INFO - Best mIoU: 0.464524
+2026-04-07 12:50:44,312 - Model - INFO - **** Epoch 4 (4/64) ****
+2026-04-07 12:50:44,312 - Model - INFO - Learning rate:0.001000
+2026-04-07 13:26:33,592 - Model - INFO - Training mean loss: 0.459165
+2026-04-07 13:26:33,593 - Model - INFO - Training accuracy: 0.861946
+2026-04-07 13:26:34,096 - Model - INFO - ---- EPOCH 004 EVALUATION ----
+2026-04-07 13:40:14,633 - Model - INFO - eval mean loss: 0.696236
+2026-04-07 13:40:14,633 - Model - INFO - eval point avg class IoU: 0.475875
+2026-04-07 13:40:14,633 - Model - INFO - eval point accuracy: 0.818684
+2026-04-07 13:40:14,633 - Model - INFO - eval point avg class acc: 0.574274
+2026-04-07 13:40:14,633 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.093, IoU: 0.896 
+class floor          weight: 0.198, IoU: 0.960 
+class wall           weight: 0.167, IoU: 0.728 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.046 
+class window         weight: 0.018, IoU: 0.546 
+class door           weight: 0.032, IoU: 0.141 
+class table          weight: 0.030, IoU: 0.619 
+class chair          weight: 0.039, IoU: 0.699 
+class sofa           weight: 0.019, IoU: 0.120 
+class bookcase       weight: 0.003, IoU: 0.627 
+class board          weight: 0.110, IoU: 0.415 
+class clutter        weight: 0.011, IoU: 0.388 
+
+2026-04-07 13:40:14,634 - Model - INFO - Eval mean loss: 0.696236
+2026-04-07 13:40:14,634 - Model - INFO - Eval accuracy: 0.818684
+2026-04-07 13:40:14,634 - Model - INFO - Save model...
+2026-04-07 13:40:14,634 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-07 13:40:14,968 - Model - INFO - Saving model....
+2026-04-07 13:40:14,968 - Model - INFO - Best mIoU: 0.475875
+2026-04-07 13:40:14,968 - Model - INFO - **** Epoch 5 (5/64) ****
+2026-04-07 13:40:14,969 - Model - INFO - Learning rate:0.001000
+2026-04-07 14:16:01,403 - Model - INFO - Training mean loss: 0.424314
+2026-04-07 14:16:01,403 - Model - INFO - Training accuracy: 0.870686
+2026-04-07 14:16:01,904 - Model - INFO - ---- EPOCH 005 EVALUATION ----
+2026-04-07 14:29:43,617 - Model - INFO - eval mean loss: 0.770519
+2026-04-07 14:29:43,618 - Model - INFO - eval point avg class IoU: 0.491912
+2026-04-07 14:29:43,618 - Model - INFO - eval point accuracy: 0.805824
+2026-04-07 14:29:43,618 - Model - INFO - eval point avg class acc: 0.568751
+2026-04-07 14:29:43,618 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.090, IoU: 0.894 
+class floor          weight: 0.200, IoU: 0.960 
+class wall           weight: 0.170, IoU: 0.696 
+class beam           weight: 0.277, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.058 
+class window         weight: 0.018, IoU: 0.502 
+class door           weight: 0.034, IoU: 0.101 
+class table          weight: 0.031, IoU: 0.674 
+class chair          weight: 0.039, IoU: 0.673 
+class sofa           weight: 0.020, IoU: 0.351 
+class bookcase       weight: 0.003, IoU: 0.578 
+class board          weight: 0.108, IoU: 0.514 
+class clutter        weight: 0.012, IoU: 0.393 
+
+2026-04-07 14:29:43,618 - Model - INFO - Eval mean loss: 0.770519
+2026-04-07 14:29:43,618 - Model - INFO - Eval accuracy: 0.805824
+2026-04-07 14:29:43,618 - Model - INFO - Save model...
+2026-04-07 14:29:43,618 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-07 14:29:43,920 - Model - INFO - Saving model....
+2026-04-07 14:29:43,921 - Model - INFO - Best mIoU: 0.491912
+2026-04-07 14:29:43,921 - Model - INFO - **** Epoch 6 (6/64) ****
+2026-04-07 14:29:43,921 - Model - INFO - Learning rate:0.001000
+2026-04-07 15:05:31,815 - Model - INFO - Training mean loss: 0.404041
+2026-04-07 15:05:31,816 - Model - INFO - Training accuracy: 0.876112
+2026-04-07 15:05:31,816 - Model - INFO - Save model...
+2026-04-07 15:05:31,816 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-07 15:05:32,056 - Model - INFO - Saving model....
+2026-04-07 15:05:32,575 - Model - INFO - ---- EPOCH 006 EVALUATION ----
+2026-04-07 15:19:13,614 - Model - INFO - eval mean loss: 0.718652
+2026-04-07 15:19:13,615 - Model - INFO - eval point avg class IoU: 0.490444
+2026-04-07 15:19:13,615 - Model - INFO - eval point accuracy: 0.803050
+2026-04-07 15:19:13,615 - Model - INFO - eval point avg class acc: 0.601439
+2026-04-07 15:19:13,615 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.910 
+class floor          weight: 0.198, IoU: 0.960 
+class wall           weight: 0.167, IoU: 0.700 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.097 
+class window         weight: 0.017, IoU: 0.545 
+class door           weight: 0.036, IoU: 0.228 
+class table          weight: 0.031, IoU: 0.650 
+class chair          weight: 0.039, IoU: 0.630 
+class sofa           weight: 0.019, IoU: 0.225 
+class bookcase       weight: 0.003, IoU: 0.571 
+class board          weight: 0.107, IoU: 0.454 
+class clutter        weight: 0.011, IoU: 0.405 
+
+2026-04-07 15:19:13,615 - Model - INFO - Eval mean loss: 0.718652
+2026-04-07 15:19:13,615 - Model - INFO - Eval accuracy: 0.803050
+2026-04-07 15:19:13,615 - Model - INFO - Best mIoU: 0.491912
+2026-04-07 15:19:13,615 - Model - INFO - **** Epoch 7 (7/64) ****
+2026-04-07 15:19:13,615 - Model - INFO - Learning rate:0.001000
+2026-04-07 15:55:01,849 - Model - INFO - Training mean loss: 0.383522
+2026-04-07 15:55:01,849 - Model - INFO - Training accuracy: 0.881153
+2026-04-07 15:55:02,356 - Model - INFO - ---- EPOCH 007 EVALUATION ----
+2026-04-07 16:08:41,351 - Model - INFO - eval mean loss: 0.772413
+2026-04-07 16:08:41,351 - Model - INFO - eval point avg class IoU: 0.492486
+2026-04-07 16:08:41,351 - Model - INFO - eval point accuracy: 0.786639
+2026-04-07 16:08:41,351 - Model - INFO - eval point avg class acc: 0.593188
+2026-04-07 16:08:41,351 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.894 
+class floor          weight: 0.200, IoU: 0.949 
+class wall           weight: 0.169, IoU: 0.700 
+class beam           weight: 0.278, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.123 
+class window         weight: 0.018, IoU: 0.482 
+class door           weight: 0.033, IoU: 0.080 
+class table          weight: 0.030, IoU: 0.623 
+class chair          weight: 0.039, IoU: 0.645 
+class sofa           weight: 0.019, IoU: 0.431 
+class bookcase       weight: 0.003, IoU: 0.577 
+class board          weight: 0.108, IoU: 0.554 
+class clutter        weight: 0.011, IoU: 0.345 
+
+2026-04-07 16:08:41,351 - Model - INFO - Eval mean loss: 0.772413
+2026-04-07 16:08:41,351 - Model - INFO - Eval accuracy: 0.786639
+2026-04-07 16:08:41,351 - Model - INFO - Save model...
+2026-04-07 16:08:41,352 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-07 16:08:41,617 - Model - INFO - Saving model....
+2026-04-07 16:08:41,617 - Model - INFO - Best mIoU: 0.492486
+2026-04-07 16:08:41,617 - Model - INFO - **** Epoch 8 (8/64) ****
+2026-04-07 16:08:41,617 - Model - INFO - Learning rate:0.001000
+2026-04-07 16:44:29,875 - Model - INFO - Training mean loss: 0.367750
+2026-04-07 16:44:29,875 - Model - INFO - Training accuracy: 0.885179
+2026-04-07 16:44:30,385 - Model - INFO - ---- EPOCH 008 EVALUATION ----
+2026-04-07 16:58:11,141 - Model - INFO - eval mean loss: 0.646030
+2026-04-07 16:58:11,141 - Model - INFO - eval point avg class IoU: 0.516878
+2026-04-07 16:58:11,141 - Model - INFO - eval point accuracy: 0.823122
+2026-04-07 16:58:11,141 - Model - INFO - eval point avg class acc: 0.637233
+2026-04-07 16:58:11,141 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.893 
+class floor          weight: 0.198, IoU: 0.972 
+class wall           weight: 0.168, IoU: 0.729 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.103 
+class window         weight: 0.018, IoU: 0.551 
+class door           weight: 0.034, IoU: 0.330 
+class table          weight: 0.030, IoU: 0.644 
+class chair          weight: 0.039, IoU: 0.688 
+class sofa           weight: 0.020, IoU: 0.303 
+class bookcase       weight: 0.003, IoU: 0.633 
+class board          weight: 0.107, IoU: 0.442 
+class clutter        weight: 0.012, IoU: 0.431 
+
+2026-04-07 16:58:11,141 - Model - INFO - Eval mean loss: 0.646030
+2026-04-07 16:58:11,142 - Model - INFO - Eval accuracy: 0.823122
+2026-04-07 16:58:11,142 - Model - INFO - Save model...
+2026-04-07 16:58:11,142 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-07 16:58:11,491 - Model - INFO - Saving model....
+2026-04-07 16:58:11,492 - Model - INFO - Best mIoU: 0.516878
+2026-04-07 16:58:11,492 - Model - INFO - **** Epoch 9 (9/64) ****
+2026-04-07 16:58:11,492 - Model - INFO - Learning rate:0.001000
+2026-04-07 17:34:01,464 - Model - INFO - Training mean loss: 0.358045
+2026-04-07 17:34:01,465 - Model - INFO - Training accuracy: 0.888492
+2026-04-07 17:34:01,973 - Model - INFO - ---- EPOCH 009 EVALUATION ----
+2026-04-07 17:47:42,537 - Model - INFO - eval mean loss: 0.741015
+2026-04-07 17:47:42,537 - Model - INFO - eval point avg class IoU: 0.496013
+2026-04-07 17:47:42,537 - Model - INFO - eval point accuracy: 0.796022
+2026-04-07 17:47:42,537 - Model - INFO - eval point avg class acc: 0.618434
+2026-04-07 17:47:42,537 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.896 
+class floor          weight: 0.198, IoU: 0.961 
+class wall           weight: 0.166, IoU: 0.672 
+class beam           weight: 0.283, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.100 
+class window         weight: 0.019, IoU: 0.575 
+class door           weight: 0.034, IoU: 0.154 
+class table          weight: 0.030, IoU: 0.675 
+class chair          weight: 0.039, IoU: 0.720 
+class sofa           weight: 0.019, IoU: 0.330 
+class bookcase       weight: 0.003, IoU: 0.592 
+class board          weight: 0.106, IoU: 0.356 
+class clutter        weight: 0.012, IoU: 0.417 
+
+2026-04-07 17:47:42,537 - Model - INFO - Eval mean loss: 0.741015
+2026-04-07 17:47:42,537 - Model - INFO - Eval accuracy: 0.796022
+2026-04-07 17:47:42,537 - Model - INFO - Best mIoU: 0.516878
+2026-04-07 17:47:42,537 - Model - INFO - **** Epoch 10 (10/64) ****
+2026-04-07 17:47:42,537 - Model - INFO - Learning rate:0.001000
+2026-04-07 18:23:29,146 - Model - INFO - Training mean loss: 0.347805
+2026-04-07 18:23:29,147 - Model - INFO - Training accuracy: 0.890214
+2026-04-07 18:23:29,650 - Model - INFO - ---- EPOCH 010 EVALUATION ----
+2026-04-07 18:37:09,601 - Model - INFO - eval mean loss: 0.754874
+2026-04-07 18:37:09,601 - Model - INFO - eval point avg class IoU: 0.482127
+2026-04-07 18:37:09,601 - Model - INFO - eval point accuracy: 0.791643
+2026-04-07 18:37:09,601 - Model - INFO - eval point avg class acc: 0.618854
+2026-04-07 18:37:09,601 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.901 
+class floor          weight: 0.198, IoU: 0.943 
+class wall           weight: 0.167, IoU: 0.669 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.046 
+class window         weight: 0.018, IoU: 0.541 
+class door           weight: 0.034, IoU: 0.283 
+class table          weight: 0.030, IoU: 0.672 
+class chair          weight: 0.039, IoU: 0.661 
+class sofa           weight: 0.018, IoU: 0.343 
+class bookcase       weight: 0.003, IoU: 0.560 
+class board          weight: 0.109, IoU: 0.225 
+class clutter        weight: 0.012, IoU: 0.421 
+
+2026-04-07 18:37:09,601 - Model - INFO - Eval mean loss: 0.754874
+2026-04-07 18:37:09,601 - Model - INFO - Eval accuracy: 0.791643
+2026-04-07 18:37:09,601 - Model - INFO - Best mIoU: 0.516878
+2026-04-07 18:37:09,601 - Model - INFO - **** Epoch 11 (11/64) ****
+2026-04-07 18:37:09,601 - Model - INFO - Learning rate:0.000700
+2026-04-07 19:12:56,627 - Model - INFO - Training mean loss: 0.306503
+2026-04-07 19:12:56,627 - Model - INFO - Training accuracy: 0.901947
+2026-04-07 19:12:56,627 - Model - INFO - Save model...
+2026-04-07 19:12:56,627 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-07 19:12:56,975 - Model - INFO - Saving model....
+2026-04-07 19:12:57,493 - Model - INFO - ---- EPOCH 011 EVALUATION ----
+2026-04-07 19:26:38,050 - Model - INFO - eval mean loss: 0.734802
+2026-04-07 19:26:38,050 - Model - INFO - eval point avg class IoU: 0.504283
+2026-04-07 19:26:38,050 - Model - INFO - eval point accuracy: 0.823109
+2026-04-07 19:26:38,050 - Model - INFO - eval point avg class acc: 0.626526
+2026-04-07 19:26:38,050 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.905 
+class floor          weight: 0.200, IoU: 0.962 
+class wall           weight: 0.168, IoU: 0.745 
+class beam           weight: 0.278, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.036 
+class window         weight: 0.019, IoU: 0.551 
+class door           weight: 0.034, IoU: 0.217 
+class table          weight: 0.029, IoU: 0.666 
+class chair          weight: 0.038, IoU: 0.622 
+class sofa           weight: 0.019, IoU: 0.384 
+class bookcase       weight: 0.003, IoU: 0.607 
+class board          weight: 0.108, IoU: 0.438 
+class clutter        weight: 0.012, IoU: 0.422 
+
+2026-04-07 19:26:38,050 - Model - INFO - Eval mean loss: 0.734802
+2026-04-07 19:26:38,050 - Model - INFO - Eval accuracy: 0.823109
+2026-04-07 19:26:38,050 - Model - INFO - Best mIoU: 0.516878
+2026-04-07 19:26:38,050 - Model - INFO - **** Epoch 12 (12/64) ****
+2026-04-07 19:26:38,050 - Model - INFO - Learning rate:0.000700
+2026-04-07 20:02:24,664 - Model - INFO - Training mean loss: 0.301048
+2026-04-07 20:02:24,665 - Model - INFO - Training accuracy: 0.903358
+2026-04-07 20:02:25,171 - Model - INFO - ---- EPOCH 012 EVALUATION ----
+2026-04-07 20:16:04,765 - Model - INFO - eval mean loss: 0.719971
+2026-04-07 20:16:04,766 - Model - INFO - eval point avg class IoU: 0.514344
+2026-04-07 20:16:04,766 - Model - INFO - eval point accuracy: 0.810108
+2026-04-07 20:16:04,766 - Model - INFO - eval point avg class acc: 0.642758
+2026-04-07 20:16:04,766 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.888 
+class floor          weight: 0.200, IoU: 0.967 
+class wall           weight: 0.168, IoU: 0.711 
+class beam           weight: 0.278, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.142 
+class window         weight: 0.018, IoU: 0.526 
+class door           weight: 0.032, IoU: 0.175 
+class table          weight: 0.030, IoU: 0.690 
+class chair          weight: 0.039, IoU: 0.730 
+class sofa           weight: 0.019, IoU: 0.321 
+class bookcase       weight: 0.003, IoU: 0.624 
+class board          weight: 0.109, IoU: 0.497 
+class clutter        weight: 0.012, IoU: 0.415 
+
+2026-04-07 20:16:04,767 - Model - INFO - Eval mean loss: 0.719971
+2026-04-07 20:16:04,767 - Model - INFO - Eval accuracy: 0.810108
+2026-04-07 20:16:04,767 - Model - INFO - Best mIoU: 0.516878
+2026-04-07 20:16:04,767 - Model - INFO - **** Epoch 13 (13/64) ****
+2026-04-07 20:16:04,767 - Model - INFO - Learning rate:0.000700
+2026-04-07 20:51:50,609 - Model - INFO - Training mean loss: 0.296171
+2026-04-07 20:51:50,609 - Model - INFO - Training accuracy: 0.904937
+2026-04-07 20:51:51,120 - Model - INFO - ---- EPOCH 013 EVALUATION ----
+2026-04-07 21:05:31,889 - Model - INFO - eval mean loss: 0.855310
+2026-04-07 21:05:31,890 - Model - INFO - eval point avg class IoU: 0.493728
+2026-04-07 21:05:31,890 - Model - INFO - eval point accuracy: 0.812660
+2026-04-07 21:05:31,890 - Model - INFO - eval point avg class acc: 0.592088
+2026-04-07 21:05:31,890 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.895 
+class floor          weight: 0.199, IoU: 0.961 
+class wall           weight: 0.168, IoU: 0.741 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.023 
+class window         weight: 0.019, IoU: 0.535 
+class door           weight: 0.034, IoU: 0.094 
+class table          weight: 0.029, IoU: 0.686 
+class chair          weight: 0.039, IoU: 0.720 
+class sofa           weight: 0.019, IoU: 0.328 
+class bookcase       weight: 0.003, IoU: 0.576 
+class board          weight: 0.106, IoU: 0.478 
+class clutter        weight: 0.012, IoU: 0.381 
+
+2026-04-07 21:05:31,890 - Model - INFO - Eval mean loss: 0.855310
+2026-04-07 21:05:31,890 - Model - INFO - Eval accuracy: 0.812660
+2026-04-07 21:05:31,890 - Model - INFO - Best mIoU: 0.516878
+2026-04-07 21:05:31,890 - Model - INFO - **** Epoch 14 (14/64) ****
+2026-04-07 21:05:31,890 - Model - INFO - Learning rate:0.000700
+2026-04-07 21:41:21,069 - Model - INFO - Training mean loss: 0.290557
+2026-04-07 21:41:21,069 - Model - INFO - Training accuracy: 0.906668
+2026-04-07 21:41:21,575 - Model - INFO - ---- EPOCH 014 EVALUATION ----
+2026-04-07 21:55:03,166 - Model - INFO - eval mean loss: 0.830105
+2026-04-07 21:55:03,166 - Model - INFO - eval point avg class IoU: 0.475176
+2026-04-07 21:55:03,166 - Model - INFO - eval point accuracy: 0.807776
+2026-04-07 21:55:03,166 - Model - INFO - eval point avg class acc: 0.595261
+2026-04-07 21:55:03,166 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.897 
+class floor          weight: 0.199, IoU: 0.967 
+class wall           weight: 0.168, IoU: 0.727 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.015 
+class window         weight: 0.018, IoU: 0.561 
+class door           weight: 0.033, IoU: 0.151 
+class table          weight: 0.030, IoU: 0.661 
+class chair          weight: 0.038, IoU: 0.631 
+class sofa           weight: 0.019, IoU: 0.222 
+class bookcase       weight: 0.003, IoU: 0.566 
+class board          weight: 0.108, IoU: 0.392 
+class clutter        weight: 0.012, IoU: 0.387 
+
+2026-04-07 21:55:03,166 - Model - INFO - Eval mean loss: 0.830105
+2026-04-07 21:55:03,166 - Model - INFO - Eval accuracy: 0.807776
+2026-04-07 21:55:03,166 - Model - INFO - Best mIoU: 0.516878
+2026-04-07 21:55:03,166 - Model - INFO - **** Epoch 15 (15/64) ****
+2026-04-07 21:55:03,166 - Model - INFO - Learning rate:0.000700
+2026-04-07 22:30:50,227 - Model - INFO - Training mean loss: 0.282635
+2026-04-07 22:30:50,227 - Model - INFO - Training accuracy: 0.908769
+2026-04-07 22:30:50,733 - Model - INFO - ---- EPOCH 015 EVALUATION ----
+2026-04-07 22:44:32,654 - Model - INFO - eval mean loss: 0.740090
+2026-04-07 22:44:32,654 - Model - INFO - eval point avg class IoU: 0.506514
+2026-04-07 22:44:32,654 - Model - INFO - eval point accuracy: 0.802784
+2026-04-07 22:44:32,654 - Model - INFO - eval point avg class acc: 0.638808
+2026-04-07 22:44:32,654 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.898 
+class floor          weight: 0.199, IoU: 0.961 
+class wall           weight: 0.169, IoU: 0.710 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.160 
+class window         weight: 0.018, IoU: 0.599 
+class door           weight: 0.033, IoU: 0.234 
+class table          weight: 0.029, IoU: 0.652 
+class chair          weight: 0.039, IoU: 0.682 
+class sofa           weight: 0.019, IoU: 0.352 
+class bookcase       weight: 0.003, IoU: 0.575 
+class board          weight: 0.108, IoU: 0.361 
+class clutter        weight: 0.011, IoU: 0.401 
+
+2026-04-07 22:44:32,654 - Model - INFO - Eval mean loss: 0.740090
+2026-04-07 22:44:32,654 - Model - INFO - Eval accuracy: 0.802784
+2026-04-07 22:44:32,654 - Model - INFO - Best mIoU: 0.516878
+2026-04-07 22:44:32,654 - Model - INFO - **** Epoch 16 (16/64) ****
+2026-04-07 22:44:32,654 - Model - INFO - Learning rate:0.000700
+2026-04-07 23:20:20,836 - Model - INFO - Training mean loss: 0.281561
+2026-04-07 23:20:20,836 - Model - INFO - Training accuracy: 0.909247
+2026-04-07 23:20:20,836 - Model - INFO - Save model...
+2026-04-07 23:20:20,837 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-07 23:20:21,186 - Model - INFO - Saving model....
+2026-04-07 23:20:21,706 - Model - INFO - ---- EPOCH 016 EVALUATION ----
+2026-04-07 23:34:01,795 - Model - INFO - eval mean loss: 0.759044
+2026-04-07 23:34:01,795 - Model - INFO - eval point avg class IoU: 0.514152
+2026-04-07 23:34:01,795 - Model - INFO - eval point accuracy: 0.809365
+2026-04-07 23:34:01,795 - Model - INFO - eval point avg class acc: 0.618215
+2026-04-07 23:34:01,795 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.896 
+class floor          weight: 0.198, IoU: 0.953 
+class wall           weight: 0.167, IoU: 0.724 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.088 
+class window         weight: 0.017, IoU: 0.518 
+class door           weight: 0.033, IoU: 0.174 
+class table          weight: 0.031, IoU: 0.677 
+class chair          weight: 0.039, IoU: 0.756 
+class sofa           weight: 0.019, IoU: 0.392 
+class bookcase       weight: 0.003, IoU: 0.579 
+class board          weight: 0.108, IoU: 0.529 
+class clutter        weight: 0.012, IoU: 0.398 
+
+2026-04-07 23:34:01,795 - Model - INFO - Eval mean loss: 0.759044
+2026-04-07 23:34:01,796 - Model - INFO - Eval accuracy: 0.809365
+2026-04-07 23:34:01,796 - Model - INFO - Best mIoU: 0.516878
+2026-04-07 23:34:01,796 - Model - INFO - **** Epoch 17 (17/64) ****
+2026-04-07 23:34:01,796 - Model - INFO - Learning rate:0.000700
+2026-04-08 00:09:50,845 - Model - INFO - Training mean loss: 0.280032
+2026-04-08 00:09:50,846 - Model - INFO - Training accuracy: 0.909975
+2026-04-08 00:09:51,350 - Model - INFO - ---- EPOCH 017 EVALUATION ----
+2026-04-08 00:23:32,401 - Model - INFO - eval mean loss: 0.735457
+2026-04-08 00:23:32,402 - Model - INFO - eval point avg class IoU: 0.517392
+2026-04-08 00:23:32,402 - Model - INFO - eval point accuracy: 0.821309
+2026-04-08 00:23:32,402 - Model - INFO - eval point avg class acc: 0.602796
+2026-04-08 00:23:32,402 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.899 
+class floor          weight: 0.198, IoU: 0.958 
+class wall           weight: 0.166, IoU: 0.738 
+class beam           weight: 0.280, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.101 
+class window         weight: 0.017, IoU: 0.538 
+class door           weight: 0.034, IoU: 0.153 
+class table          weight: 0.031, IoU: 0.658 
+class chair          weight: 0.039, IoU: 0.722 
+class sofa           weight: 0.018, IoU: 0.437 
+class bookcase       weight: 0.003, IoU: 0.633 
+class board          weight: 0.110, IoU: 0.466 
+class clutter        weight: 0.012, IoU: 0.422 
+
+2026-04-08 00:23:32,402 - Model - INFO - Eval mean loss: 0.735457
+2026-04-08 00:23:32,402 - Model - INFO - Eval accuracy: 0.821309
+2026-04-08 00:23:32,402 - Model - INFO - Save model...
+2026-04-08 00:23:32,402 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-08 00:23:32,730 - Model - INFO - Saving model....
+2026-04-08 00:23:32,731 - Model - INFO - Best mIoU: 0.517392
+2026-04-08 00:23:32,731 - Model - INFO - **** Epoch 18 (18/64) ****
+2026-04-08 00:23:32,731 - Model - INFO - Learning rate:0.000700
+2026-04-08 00:59:22,404 - Model - INFO - Training mean loss: 0.277204
+2026-04-08 00:59:22,404 - Model - INFO - Training accuracy: 0.910616
+2026-04-08 00:59:23,217 - Model - INFO - ---- EPOCH 018 EVALUATION ----
+2026-04-08 01:13:05,128 - Model - INFO - eval mean loss: 0.805808
+2026-04-08 01:13:05,128 - Model - INFO - eval point avg class IoU: 0.510005
+2026-04-08 01:13:05,128 - Model - INFO - eval point accuracy: 0.813530
+2026-04-08 01:13:05,128 - Model - INFO - eval point avg class acc: 0.597384
+2026-04-08 01:13:05,128 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.897 
+class floor          weight: 0.199, IoU: 0.968 
+class wall           weight: 0.168, IoU: 0.717 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.103 
+class window         weight: 0.018, IoU: 0.581 
+class door           weight: 0.033, IoU: 0.137 
+class table          weight: 0.031, IoU: 0.694 
+class chair          weight: 0.039, IoU: 0.715 
+class sofa           weight: 0.020, IoU: 0.306 
+class bookcase       weight: 0.002, IoU: 0.582 
+class board          weight: 0.108, IoU: 0.514 
+class clutter        weight: 0.011, IoU: 0.417 
+
+2026-04-08 01:13:05,128 - Model - INFO - Eval mean loss: 0.805808
+2026-04-08 01:13:05,128 - Model - INFO - Eval accuracy: 0.813530
+2026-04-08 01:13:05,128 - Model - INFO - Best mIoU: 0.517392
+2026-04-08 01:13:05,129 - Model - INFO - **** Epoch 19 (19/64) ****
+2026-04-08 01:13:05,129 - Model - INFO - Learning rate:0.000700
+2026-04-08 01:48:52,858 - Model - INFO - Training mean loss: 0.274430
+2026-04-08 01:48:52,858 - Model - INFO - Training accuracy: 0.911525
+2026-04-08 01:48:53,364 - Model - INFO - ---- EPOCH 019 EVALUATION ----
+2026-04-08 02:02:38,412 - Model - INFO - eval mean loss: 0.822776
+2026-04-08 02:02:38,412 - Model - INFO - eval point avg class IoU: 0.497469
+2026-04-08 02:02:38,412 - Model - INFO - eval point accuracy: 0.810634
+2026-04-08 02:02:38,412 - Model - INFO - eval point avg class acc: 0.618091
+2026-04-08 02:02:38,412 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.897 
+class floor          weight: 0.200, IoU: 0.964 
+class wall           weight: 0.168, IoU: 0.724 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.112 
+class window         weight: 0.019, IoU: 0.556 
+class door           weight: 0.031, IoU: 0.097 
+class table          weight: 0.031, IoU: 0.676 
+class chair          weight: 0.039, IoU: 0.649 
+class sofa           weight: 0.019, IoU: 0.300 
+class bookcase       weight: 0.003, IoU: 0.573 
+class board          weight: 0.109, IoU: 0.521 
+class clutter        weight: 0.012, IoU: 0.399 
+
+2026-04-08 02:02:38,412 - Model - INFO - Eval mean loss: 0.822776
+2026-04-08 02:02:38,412 - Model - INFO - Eval accuracy: 0.810634
+2026-04-08 02:02:38,412 - Model - INFO - Best mIoU: 0.517392
+2026-04-08 02:02:38,413 - Model - INFO - **** Epoch 20 (20/64) ****
+2026-04-08 02:02:38,413 - Model - INFO - Learning rate:0.000700
+2026-04-08 02:38:28,625 - Model - INFO - Training mean loss: 0.271795
+2026-04-08 02:38:28,625 - Model - INFO - Training accuracy: 0.912333
+2026-04-08 02:38:29,134 - Model - INFO - ---- EPOCH 020 EVALUATION ----
+2026-04-08 02:52:10,867 - Model - INFO - eval mean loss: 0.715794
+2026-04-08 02:52:10,867 - Model - INFO - eval point avg class IoU: 0.521362
+2026-04-08 02:52:10,867 - Model - INFO - eval point accuracy: 0.822717
+2026-04-08 02:52:10,867 - Model - INFO - eval point avg class acc: 0.615336
+2026-04-08 02:52:10,868 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.878 
+class floor          weight: 0.197, IoU: 0.963 
+class wall           weight: 0.167, IoU: 0.738 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.094 
+class window         weight: 0.018, IoU: 0.579 
+class door           weight: 0.035, IoU: 0.179 
+class table          weight: 0.030, IoU: 0.688 
+class chair          weight: 0.039, IoU: 0.747 
+class sofa           weight: 0.019, IoU: 0.359 
+class bookcase       weight: 0.003, IoU: 0.649 
+class board          weight: 0.107, IoU: 0.484 
+class clutter        weight: 0.011, IoU: 0.419 
+
+2026-04-08 02:52:10,868 - Model - INFO - Eval mean loss: 0.715794
+2026-04-08 02:52:10,868 - Model - INFO - Eval accuracy: 0.822717
+2026-04-08 02:52:10,868 - Model - INFO - Save model...
+2026-04-08 02:52:10,868 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-08 02:52:11,211 - Model - INFO - Saving model....
+2026-04-08 02:52:11,211 - Model - INFO - Best mIoU: 0.521362
+2026-04-08 02:52:11,212 - Model - INFO - **** Epoch 21 (21/64) ****
+2026-04-08 02:52:11,212 - Model - INFO - Learning rate:0.000490
+2026-04-08 03:27:59,162 - Model - INFO - Training mean loss: 0.244017
+2026-04-08 03:27:59,162 - Model - INFO - Training accuracy: 0.919956
+2026-04-08 03:27:59,162 - Model - INFO - Save model...
+2026-04-08 03:27:59,162 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-08 03:27:59,507 - Model - INFO - Saving model....
+2026-04-08 03:28:00,030 - Model - INFO - ---- EPOCH 021 EVALUATION ----
+2026-04-08 03:41:41,825 - Model - INFO - eval mean loss: 0.792183
+2026-04-08 03:41:41,825 - Model - INFO - eval point avg class IoU: 0.510286
+2026-04-08 03:41:41,826 - Model - INFO - eval point accuracy: 0.824463
+2026-04-08 03:41:41,826 - Model - INFO - eval point avg class acc: 0.605267
+2026-04-08 03:41:41,826 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.896 
+class floor          weight: 0.197, IoU: 0.949 
+class wall           weight: 0.167, IoU: 0.733 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.075 
+class window         weight: 0.019, IoU: 0.597 
+class door           weight: 0.033, IoU: 0.129 
+class table          weight: 0.029, IoU: 0.678 
+class chair          weight: 0.039, IoU: 0.743 
+class sofa           weight: 0.019, IoU: 0.228 
+class bookcase       weight: 0.003, IoU: 0.635 
+class board          weight: 0.108, IoU: 0.543 
+class clutter        weight: 0.012, IoU: 0.428 
+
+2026-04-08 03:41:41,826 - Model - INFO - Eval mean loss: 0.792183
+2026-04-08 03:41:41,826 - Model - INFO - Eval accuracy: 0.824463
+2026-04-08 03:41:41,826 - Model - INFO - Best mIoU: 0.521362
+2026-04-08 03:41:41,826 - Model - INFO - **** Epoch 22 (22/64) ****
+2026-04-08 03:41:41,826 - Model - INFO - Learning rate:0.000490
+2026-04-08 04:17:30,423 - Model - INFO - Training mean loss: 0.238664
+2026-04-08 04:17:30,423 - Model - INFO - Training accuracy: 0.921426
+2026-04-08 04:17:30,929 - Model - INFO - ---- EPOCH 022 EVALUATION ----
+2026-04-08 04:31:11,279 - Model - INFO - eval mean loss: 0.836550
+2026-04-08 04:31:11,279 - Model - INFO - eval point avg class IoU: 0.522038
+2026-04-08 04:31:11,279 - Model - INFO - eval point accuracy: 0.812423
+2026-04-08 04:31:11,279 - Model - INFO - eval point avg class acc: 0.605961
+2026-04-08 04:31:11,279 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.894 
+class floor          weight: 0.198, IoU: 0.956 
+class wall           weight: 0.166, IoU: 0.701 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.178 
+class window         weight: 0.019, IoU: 0.560 
+class door           weight: 0.033, IoU: 0.077 
+class table          weight: 0.030, IoU: 0.682 
+class chair          weight: 0.039, IoU: 0.748 
+class sofa           weight: 0.019, IoU: 0.401 
+class bookcase       weight: 0.003, IoU: 0.631 
+class board          weight: 0.108, IoU: 0.527 
+class clutter        weight: 0.012, IoU: 0.431 
+
+2026-04-08 04:31:11,279 - Model - INFO - Eval mean loss: 0.836550
+2026-04-08 04:31:11,279 - Model - INFO - Eval accuracy: 0.812423
+2026-04-08 04:31:11,279 - Model - INFO - Save model...
+2026-04-08 04:31:11,279 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-08 04:31:11,626 - Model - INFO - Saving model....
+2026-04-08 04:31:11,626 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 04:31:11,626 - Model - INFO - **** Epoch 23 (23/64) ****
+2026-04-08 04:31:11,626 - Model - INFO - Learning rate:0.000490
+2026-04-08 05:07:00,925 - Model - INFO - Training mean loss: 0.236228
+2026-04-08 05:07:00,925 - Model - INFO - Training accuracy: 0.922052
+2026-04-08 05:07:01,432 - Model - INFO - ---- EPOCH 023 EVALUATION ----
+2026-04-08 05:20:43,434 - Model - INFO - eval mean loss: 0.775451
+2026-04-08 05:20:43,434 - Model - INFO - eval point avg class IoU: 0.516402
+2026-04-08 05:20:43,434 - Model - INFO - eval point accuracy: 0.824063
+2026-04-08 05:20:43,434 - Model - INFO - eval point avg class acc: 0.610384
+2026-04-08 05:20:43,435 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.885 
+class floor          weight: 0.197, IoU: 0.967 
+class wall           weight: 0.166, IoU: 0.747 
+class beam           weight: 0.283, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.087 
+class window         weight: 0.017, IoU: 0.558 
+class door           weight: 0.032, IoU: 0.170 
+class table          weight: 0.030, IoU: 0.689 
+class chair          weight: 0.039, IoU: 0.693 
+class sofa           weight: 0.019, IoU: 0.282 
+class bookcase       weight: 0.003, IoU: 0.648 
+class board          weight: 0.110, IoU: 0.594 
+class clutter        weight: 0.012, IoU: 0.396 
+
+2026-04-08 05:20:43,435 - Model - INFO - Eval mean loss: 0.775451
+2026-04-08 05:20:43,435 - Model - INFO - Eval accuracy: 0.824063
+2026-04-08 05:20:43,435 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 05:20:43,435 - Model - INFO - **** Epoch 24 (24/64) ****
+2026-04-08 05:20:43,435 - Model - INFO - Learning rate:0.000490
+2026-04-08 05:56:35,681 - Model - INFO - Training mean loss: 0.234021
+2026-04-08 05:56:35,682 - Model - INFO - Training accuracy: 0.922988
+2026-04-08 05:56:36,186 - Model - INFO - ---- EPOCH 024 EVALUATION ----
+2026-04-08 06:10:16,438 - Model - INFO - eval mean loss: 0.752799
+2026-04-08 06:10:16,439 - Model - INFO - eval point avg class IoU: 0.506005
+2026-04-08 06:10:16,439 - Model - INFO - eval point accuracy: 0.812837
+2026-04-08 06:10:16,439 - Model - INFO - eval point avg class acc: 0.624353
+2026-04-08 06:10:16,439 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.889 
+class floor          weight: 0.199, IoU: 0.967 
+class wall           weight: 0.167, IoU: 0.714 
+class beam           weight: 0.280, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.087 
+class window         weight: 0.018, IoU: 0.590 
+class door           weight: 0.032, IoU: 0.145 
+class table          weight: 0.031, IoU: 0.647 
+class chair          weight: 0.039, IoU: 0.675 
+class sofa           weight: 0.019, IoU: 0.298 
+class bookcase       weight: 0.002, IoU: 0.618 
+class board          weight: 0.108, IoU: 0.544 
+class clutter        weight: 0.011, IoU: 0.403 
+
+2026-04-08 06:10:16,439 - Model - INFO - Eval mean loss: 0.752799
+2026-04-08 06:10:16,439 - Model - INFO - Eval accuracy: 0.812837
+2026-04-08 06:10:16,439 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 06:10:16,439 - Model - INFO - **** Epoch 25 (25/64) ****
+2026-04-08 06:10:16,439 - Model - INFO - Learning rate:0.000490
+2026-04-08 06:46:05,808 - Model - INFO - Training mean loss: 0.232869
+2026-04-08 06:46:05,809 - Model - INFO - Training accuracy: 0.923729
+2026-04-08 06:46:06,316 - Model - INFO - ---- EPOCH 025 EVALUATION ----
+2026-04-08 06:59:46,038 - Model - INFO - eval mean loss: 0.795751
+2026-04-08 06:59:46,038 - Model - INFO - eval point avg class IoU: 0.519812
+2026-04-08 06:59:46,038 - Model - INFO - eval point accuracy: 0.817723
+2026-04-08 06:59:46,038 - Model - INFO - eval point avg class acc: 0.611461
+2026-04-08 06:59:46,038 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.891 
+class floor          weight: 0.198, IoU: 0.965 
+class wall           weight: 0.167, IoU: 0.722 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.138 
+class window         weight: 0.018, IoU: 0.560 
+class door           weight: 0.032, IoU: 0.120 
+class table          weight: 0.031, IoU: 0.661 
+class chair          weight: 0.039, IoU: 0.738 
+class sofa           weight: 0.018, IoU: 0.393 
+class bookcase       weight: 0.003, IoU: 0.628 
+class board          weight: 0.108, IoU: 0.517 
+class clutter        weight: 0.012, IoU: 0.426 
+
+2026-04-08 06:59:46,038 - Model - INFO - Eval mean loss: 0.795751
+2026-04-08 06:59:46,039 - Model - INFO - Eval accuracy: 0.817723
+2026-04-08 06:59:46,039 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 06:59:46,039 - Model - INFO - **** Epoch 26 (26/64) ****
+2026-04-08 06:59:46,039 - Model - INFO - Learning rate:0.000490
+2026-04-08 07:35:36,430 - Model - INFO - Training mean loss: 0.232686
+2026-04-08 07:35:36,431 - Model - INFO - Training accuracy: 0.923345
+2026-04-08 07:35:36,431 - Model - INFO - Save model...
+2026-04-08 07:35:36,431 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-08 07:35:36,767 - Model - INFO - Saving model....
+2026-04-08 07:35:37,290 - Model - INFO - ---- EPOCH 026 EVALUATION ----
+2026-04-08 07:49:17,051 - Model - INFO - eval mean loss: 0.773353
+2026-04-08 07:49:17,052 - Model - INFO - eval point avg class IoU: 0.519523
+2026-04-08 07:49:17,052 - Model - INFO - eval point accuracy: 0.825858
+2026-04-08 07:49:17,052 - Model - INFO - eval point avg class acc: 0.612322
+2026-04-08 07:49:17,052 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.886 
+class floor          weight: 0.199, IoU: 0.973 
+class wall           weight: 0.167, IoU: 0.733 
+class beam           weight: 0.278, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.082 
+class window         weight: 0.018, IoU: 0.544 
+class door           weight: 0.034, IoU: 0.094 
+class table          weight: 0.030, IoU: 0.682 
+class chair          weight: 0.039, IoU: 0.738 
+class sofa           weight: 0.019, IoU: 0.415 
+class bookcase       weight: 0.003, IoU: 0.641 
+class board          weight: 0.110, IoU: 0.534 
+class clutter        weight: 0.011, IoU: 0.432 
+
+2026-04-08 07:49:17,052 - Model - INFO - Eval mean loss: 0.773353
+2026-04-08 07:49:17,052 - Model - INFO - Eval accuracy: 0.825858
+2026-04-08 07:49:17,052 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 07:49:17,052 - Model - INFO - **** Epoch 27 (27/64) ****
+2026-04-08 07:49:17,052 - Model - INFO - Learning rate:0.000490
+2026-04-08 08:25:07,337 - Model - INFO - Training mean loss: 0.230307
+2026-04-08 08:25:07,337 - Model - INFO - Training accuracy: 0.924252
+2026-04-08 08:25:07,844 - Model - INFO - ---- EPOCH 027 EVALUATION ----
+2026-04-08 08:38:48,561 - Model - INFO - eval mean loss: 0.837747
+2026-04-08 08:38:48,561 - Model - INFO - eval point avg class IoU: 0.510122
+2026-04-08 08:38:48,561 - Model - INFO - eval point accuracy: 0.819064
+2026-04-08 08:38:48,561 - Model - INFO - eval point avg class acc: 0.604734
+2026-04-08 08:38:48,561 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.892 
+class floor          weight: 0.199, IoU: 0.960 
+class wall           weight: 0.168, IoU: 0.726 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.060 
+class window         weight: 0.019, IoU: 0.466 
+class door           weight: 0.035, IoU: 0.102 
+class table          weight: 0.029, IoU: 0.711 
+class chair          weight: 0.039, IoU: 0.719 
+class sofa           weight: 0.018, IoU: 0.393 
+class bookcase       weight: 0.003, IoU: 0.639 
+class board          weight: 0.108, IoU: 0.555 
+class clutter        weight: 0.011, IoU: 0.408 
+
+2026-04-08 08:38:48,561 - Model - INFO - Eval mean loss: 0.837747
+2026-04-08 08:38:48,561 - Model - INFO - Eval accuracy: 0.819064
+2026-04-08 08:38:48,561 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 08:38:48,562 - Model - INFO - **** Epoch 28 (28/64) ****
+2026-04-08 08:38:48,562 - Model - INFO - Learning rate:0.000490
+2026-04-08 09:14:35,467 - Model - INFO - Training mean loss: 0.230368
+2026-04-08 09:14:35,467 - Model - INFO - Training accuracy: 0.923923
+2026-04-08 09:14:35,975 - Model - INFO - ---- EPOCH 028 EVALUATION ----
+2026-04-08 09:28:15,902 - Model - INFO - eval mean loss: 0.856331
+2026-04-08 09:28:15,902 - Model - INFO - eval point avg class IoU: 0.504868
+2026-04-08 09:28:15,902 - Model - INFO - eval point accuracy: 0.815774
+2026-04-08 09:28:15,902 - Model - INFO - eval point avg class acc: 0.616419
+2026-04-08 09:28:15,902 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.093, IoU: 0.887 
+class floor          weight: 0.197, IoU: 0.962 
+class wall           weight: 0.167, IoU: 0.729 
+class beam           weight: 0.280, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.094 
+class window         weight: 0.018, IoU: 0.491 
+class door           weight: 0.034, IoU: 0.130 
+class table          weight: 0.031, IoU: 0.681 
+class chair          weight: 0.039, IoU: 0.715 
+class sofa           weight: 0.018, IoU: 0.378 
+class bookcase       weight: 0.003, IoU: 0.629 
+class board          weight: 0.108, IoU: 0.457 
+class clutter        weight: 0.012, IoU: 0.411 
+
+2026-04-08 09:28:15,902 - Model - INFO - Eval mean loss: 0.856331
+2026-04-08 09:28:15,902 - Model - INFO - Eval accuracy: 0.815774
+2026-04-08 09:28:15,902 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 09:28:15,902 - Model - INFO - **** Epoch 29 (29/64) ****
+2026-04-08 09:28:15,902 - Model - INFO - Learning rate:0.000490
+2026-04-08 10:04:01,697 - Model - INFO - Training mean loss: 0.229446
+2026-04-08 10:04:01,697 - Model - INFO - Training accuracy: 0.924378
+2026-04-08 10:04:02,499 - Model - INFO - ---- EPOCH 029 EVALUATION ----
+2026-04-08 10:17:44,123 - Model - INFO - eval mean loss: 0.776135
+2026-04-08 10:17:44,123 - Model - INFO - eval point avg class IoU: 0.516167
+2026-04-08 10:17:44,123 - Model - INFO - eval point accuracy: 0.816039
+2026-04-08 10:17:44,124 - Model - INFO - eval point avg class acc: 0.611100
+2026-04-08 10:17:44,124 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.883 
+class floor          weight: 0.198, IoU: 0.946 
+class wall           weight: 0.166, IoU: 0.725 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.075 
+class window         weight: 0.018, IoU: 0.584 
+class door           weight: 0.035, IoU: 0.120 
+class table          weight: 0.031, IoU: 0.662 
+class chair          weight: 0.039, IoU: 0.723 
+class sofa           weight: 0.019, IoU: 0.399 
+class bookcase       weight: 0.003, IoU: 0.639 
+class board          weight: 0.108, IoU: 0.544 
+class clutter        weight: 0.011, IoU: 0.411 
+
+2026-04-08 10:17:44,124 - Model - INFO - Eval mean loss: 0.776135
+2026-04-08 10:17:44,124 - Model - INFO - Eval accuracy: 0.816039
+2026-04-08 10:17:44,124 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 10:17:44,124 - Model - INFO - **** Epoch 30 (30/64) ****
+2026-04-08 10:17:44,124 - Model - INFO - Learning rate:0.000490
+2026-04-08 10:53:33,919 - Model - INFO - Training mean loss: 0.227424
+2026-04-08 10:53:33,919 - Model - INFO - Training accuracy: 0.925250
+2026-04-08 10:53:34,726 - Model - INFO - ---- EPOCH 030 EVALUATION ----
+2026-04-08 11:07:14,532 - Model - INFO - eval mean loss: 0.851579
+2026-04-08 11:07:14,532 - Model - INFO - eval point avg class IoU: 0.499894
+2026-04-08 11:07:14,532 - Model - INFO - eval point accuracy: 0.818800
+2026-04-08 11:07:14,532 - Model - INFO - eval point avg class acc: 0.580330
+2026-04-08 11:07:14,532 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.889 
+class floor          weight: 0.199, IoU: 0.960 
+class wall           weight: 0.168, IoU: 0.733 
+class beam           weight: 0.283, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.112 
+class window         weight: 0.018, IoU: 0.549 
+class door           weight: 0.032, IoU: 0.091 
+class table          weight: 0.029, IoU: 0.670 
+class chair          weight: 0.040, IoU: 0.708 
+class sofa           weight: 0.019, IoU: 0.222 
+class bookcase       weight: 0.003, IoU: 0.596 
+class board          weight: 0.107, IoU: 0.546 
+class clutter        weight: 0.011, IoU: 0.422 
+
+2026-04-08 11:07:14,532 - Model - INFO - Eval mean loss: 0.851579
+2026-04-08 11:07:14,532 - Model - INFO - Eval accuracy: 0.818800
+2026-04-08 11:07:14,532 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 11:07:14,532 - Model - INFO - **** Epoch 31 (31/64) ****
+2026-04-08 11:07:14,533 - Model - INFO - Learning rate:0.000343
+2026-04-08 11:43:03,371 - Model - INFO - Training mean loss: 0.208359
+2026-04-08 11:43:03,372 - Model - INFO - Training accuracy: 0.930213
+2026-04-08 11:43:03,372 - Model - INFO - Save model...
+2026-04-08 11:43:03,372 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-08 11:43:03,576 - Model - INFO - Saving model....
+2026-04-08 11:43:04,098 - Model - INFO - ---- EPOCH 031 EVALUATION ----
+2026-04-08 11:56:45,745 - Model - INFO - eval mean loss: 0.812534
+2026-04-08 11:56:45,745 - Model - INFO - eval point avg class IoU: 0.518400
+2026-04-08 11:56:45,746 - Model - INFO - eval point accuracy: 0.826155
+2026-04-08 11:56:45,746 - Model - INFO - eval point avg class acc: 0.604424
+2026-04-08 11:56:45,746 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.897 
+class floor          weight: 0.199, IoU: 0.964 
+class wall           weight: 0.169, IoU: 0.743 
+class beam           weight: 0.278, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.041 
+class window         weight: 0.018, IoU: 0.602 
+class door           weight: 0.031, IoU: 0.117 
+class table          weight: 0.031, IoU: 0.702 
+class chair          weight: 0.039, IoU: 0.739 
+class sofa           weight: 0.019, IoU: 0.322 
+class bookcase       weight: 0.003, IoU: 0.629 
+class board          weight: 0.108, IoU: 0.566 
+class clutter        weight: 0.012, IoU: 0.415 
+
+2026-04-08 11:56:45,746 - Model - INFO - Eval mean loss: 0.812534
+2026-04-08 11:56:45,746 - Model - INFO - Eval accuracy: 0.826155
+2026-04-08 11:56:45,746 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 11:56:45,746 - Model - INFO - **** Epoch 32 (32/64) ****
+2026-04-08 11:56:45,746 - Model - INFO - Learning rate:0.000343
+2026-04-08 12:32:33,888 - Model - INFO - Training mean loss: 0.202579
+2026-04-08 12:32:33,888 - Model - INFO - Training accuracy: 0.932155
+2026-04-08 12:32:34,396 - Model - INFO - ---- EPOCH 032 EVALUATION ----
+2026-04-08 12:46:14,721 - Model - INFO - eval mean loss: 0.820326
+2026-04-08 12:46:14,721 - Model - INFO - eval point avg class IoU: 0.514286
+2026-04-08 12:46:14,721 - Model - INFO - eval point accuracy: 0.821791
+2026-04-08 12:46:14,722 - Model - INFO - eval point avg class acc: 0.617725
+2026-04-08 12:46:14,722 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.892 
+class floor          weight: 0.199, IoU: 0.964 
+class wall           weight: 0.168, IoU: 0.734 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.060 
+class window         weight: 0.018, IoU: 0.562 
+class door           weight: 0.034, IoU: 0.103 
+class table          weight: 0.030, IoU: 0.686 
+class chair          weight: 0.039, IoU: 0.728 
+class sofa           weight: 0.019, IoU: 0.416 
+class bookcase       weight: 0.003, IoU: 0.623 
+class board          weight: 0.107, IoU: 0.496 
+class clutter        weight: 0.011, IoU: 0.422 
+
+2026-04-08 12:46:14,722 - Model - INFO - Eval mean loss: 0.820326
+2026-04-08 12:46:14,722 - Model - INFO - Eval accuracy: 0.821791
+2026-04-08 12:46:14,722 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 12:46:14,722 - Model - INFO - **** Epoch 33 (33/64) ****
+2026-04-08 12:46:14,722 - Model - INFO - Learning rate:0.000343
+2026-04-08 13:22:01,440 - Model - INFO - Training mean loss: 0.203683
+2026-04-08 13:22:01,440 - Model - INFO - Training accuracy: 0.931854
+2026-04-08 13:22:01,948 - Model - INFO - ---- EPOCH 033 EVALUATION ----
+2026-04-08 13:35:41,502 - Model - INFO - eval mean loss: 0.836259
+2026-04-08 13:35:41,502 - Model - INFO - eval point avg class IoU: 0.511788
+2026-04-08 13:35:41,502 - Model - INFO - eval point accuracy: 0.825623
+2026-04-08 13:35:41,502 - Model - INFO - eval point avg class acc: 0.596569
+2026-04-08 13:35:41,502 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.090, IoU: 0.893 
+class floor          weight: 0.198, IoU: 0.970 
+class wall           weight: 0.168, IoU: 0.741 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.050 
+class window         weight: 0.019, IoU: 0.580 
+class door           weight: 0.033, IoU: 0.088 
+class table          weight: 0.029, IoU: 0.684 
+class chair          weight: 0.038, IoU: 0.741 
+class sofa           weight: 0.019, IoU: 0.327 
+class bookcase       weight: 0.003, IoU: 0.622 
+class board          weight: 0.108, IoU: 0.518 
+class clutter        weight: 0.011, IoU: 0.440 
+
+2026-04-08 13:35:41,502 - Model - INFO - Eval mean loss: 0.836259
+2026-04-08 13:35:41,502 - Model - INFO - Eval accuracy: 0.825623
+2026-04-08 13:35:41,502 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 13:35:41,502 - Model - INFO - **** Epoch 34 (34/64) ****
+2026-04-08 13:35:41,502 - Model - INFO - Learning rate:0.000343
+2026-04-08 14:11:30,751 - Model - INFO - Training mean loss: 0.202567
+2026-04-08 14:11:30,751 - Model - INFO - Training accuracy: 0.932098
+2026-04-08 14:11:31,258 - Model - INFO - ---- EPOCH 034 EVALUATION ----
+2026-04-08 14:25:13,122 - Model - INFO - eval mean loss: 0.832375
+2026-04-08 14:25:13,122 - Model - INFO - eval point avg class IoU: 0.517216
+2026-04-08 14:25:13,122 - Model - INFO - eval point accuracy: 0.804600
+2026-04-08 14:25:13,122 - Model - INFO - eval point avg class acc: 0.617812
+2026-04-08 14:25:13,122 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.891 
+class floor          weight: 0.199, IoU: 0.960 
+class wall           weight: 0.168, IoU: 0.717 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.154 
+class window         weight: 0.018, IoU: 0.560 
+class door           weight: 0.031, IoU: 0.115 
+class table          weight: 0.031, IoU: 0.668 
+class chair          weight: 0.039, IoU: 0.723 
+class sofa           weight: 0.019, IoU: 0.408 
+class bookcase       weight: 0.003, IoU: 0.610 
+class board          weight: 0.109, IoU: 0.517 
+class clutter        weight: 0.012, IoU: 0.402 
+
+2026-04-08 14:25:13,123 - Model - INFO - Eval mean loss: 0.832375
+2026-04-08 14:25:13,123 - Model - INFO - Eval accuracy: 0.804600
+2026-04-08 14:25:13,123 - Model - INFO - Best mIoU: 0.522038
+2026-04-08 14:25:13,123 - Model - INFO - **** Epoch 35 (35/64) ****
+2026-04-08 14:25:13,123 - Model - INFO - Learning rate:0.000343
+2026-04-08 15:01:02,110 - Model - INFO - Training mean loss: 0.200190
+2026-04-08 15:01:02,111 - Model - INFO - Training accuracy: 0.933116
+2026-04-08 15:01:02,617 - Model - INFO - ---- EPOCH 035 EVALUATION ----
+2026-04-08 15:14:43,846 - Model - INFO - eval mean loss: 0.786352
+2026-04-08 15:14:43,846 - Model - INFO - eval point avg class IoU: 0.522806
+2026-04-08 15:14:43,846 - Model - INFO - eval point accuracy: 0.818875
+2026-04-08 15:14:43,847 - Model - INFO - eval point avg class acc: 0.637144
+2026-04-08 15:14:43,847 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.887 
+class floor          weight: 0.198, IoU: 0.969 
+class wall           weight: 0.167, IoU: 0.729 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.135 
+class window         weight: 0.019, IoU: 0.608 
+class door           weight: 0.034, IoU: 0.113 
+class table          weight: 0.030, IoU: 0.674 
+class chair          weight: 0.038, IoU: 0.720 
+class sofa           weight: 0.019, IoU: 0.446 
+class bookcase       weight: 0.003, IoU: 0.639 
+class board          weight: 0.108, IoU: 0.447 
+class clutter        weight: 0.012, IoU: 0.428 
+
+2026-04-08 15:14:43,847 - Model - INFO - Eval mean loss: 0.786352
+2026-04-08 15:14:43,847 - Model - INFO - Eval accuracy: 0.818875
+2026-04-08 15:14:43,847 - Model - INFO - Save model...
+2026-04-08 15:14:43,847 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-08 15:14:44,121 - Model - INFO - Saving model....
+2026-04-08 15:14:44,121 - Model - INFO - Best mIoU: 0.522806
+2026-04-08 15:14:44,121 - Model - INFO - **** Epoch 36 (36/64) ****
+2026-04-08 15:14:44,121 - Model - INFO - Learning rate:0.000343
+2026-04-08 15:50:35,159 - Model - INFO - Training mean loss: 0.200114
+2026-04-08 15:50:35,159 - Model - INFO - Training accuracy: 0.933219
+2026-04-08 15:50:35,159 - Model - INFO - Save model...
+2026-04-08 15:50:35,159 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-08 15:50:35,507 - Model - INFO - Saving model....
+2026-04-08 15:50:36,028 - Model - INFO - ---- EPOCH 036 EVALUATION ----
+2026-04-08 16:04:15,750 - Model - INFO - eval mean loss: 0.854785
+2026-04-08 16:04:15,750 - Model - INFO - eval point avg class IoU: 0.517578
+2026-04-08 16:04:15,750 - Model - INFO - eval point accuracy: 0.814553
+2026-04-08 16:04:15,750 - Model - INFO - eval point avg class acc: 0.624864
+2026-04-08 16:04:15,751 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.884 
+class floor          weight: 0.198, IoU: 0.962 
+class wall           weight: 0.167, IoU: 0.717 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.126 
+class window         weight: 0.018, IoU: 0.577 
+class door           weight: 0.033, IoU: 0.109 
+class table          weight: 0.031, IoU: 0.659 
+class chair          weight: 0.038, IoU: 0.725 
+class sofa           weight: 0.020, IoU: 0.364 
+class bookcase       weight: 0.003, IoU: 0.627 
+class board          weight: 0.108, IoU: 0.554 
+class clutter        weight: 0.011, IoU: 0.424 
+
+2026-04-08 16:04:15,751 - Model - INFO - Eval mean loss: 0.854785
+2026-04-08 16:04:15,751 - Model - INFO - Eval accuracy: 0.814553
+2026-04-08 16:04:15,751 - Model - INFO - Best mIoU: 0.522806
+2026-04-08 16:04:15,751 - Model - INFO - **** Epoch 37 (37/64) ****
+2026-04-08 16:04:15,751 - Model - INFO - Learning rate:0.000343
+2026-04-08 16:40:04,079 - Model - INFO - Training mean loss: 0.198074
+2026-04-08 16:40:04,080 - Model - INFO - Training accuracy: 0.933572
+2026-04-08 16:40:04,584 - Model - INFO - ---- EPOCH 037 EVALUATION ----
+2026-04-08 16:53:45,925 - Model - INFO - eval mean loss: 0.866008
+2026-04-08 16:53:45,925 - Model - INFO - eval point avg class IoU: 0.512560
+2026-04-08 16:53:45,925 - Model - INFO - eval point accuracy: 0.822628
+2026-04-08 16:53:45,925 - Model - INFO - eval point avg class acc: 0.605058
+2026-04-08 16:53:45,925 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.898 
+class floor          weight: 0.197, IoU: 0.951 
+class wall           weight: 0.167, IoU: 0.735 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.060 
+class window         weight: 0.018, IoU: 0.546 
+class door           weight: 0.034, IoU: 0.098 
+class table          weight: 0.030, IoU: 0.700 
+class chair          weight: 0.039, IoU: 0.723 
+class sofa           weight: 0.019, IoU: 0.343 
+class bookcase       weight: 0.003, IoU: 0.644 
+class board          weight: 0.108, IoU: 0.546 
+class clutter        weight: 0.011, IoU: 0.420 
+
+2026-04-08 16:53:45,926 - Model - INFO - Eval mean loss: 0.866008
+2026-04-08 16:53:45,926 - Model - INFO - Eval accuracy: 0.822628
+2026-04-08 16:53:45,926 - Model - INFO - Best mIoU: 0.522806
+2026-04-08 16:53:45,926 - Model - INFO - **** Epoch 38 (38/64) ****
+2026-04-08 16:53:45,926 - Model - INFO - Learning rate:0.000343
+2026-04-08 17:29:35,016 - Model - INFO - Training mean loss: 0.197464
+2026-04-08 17:29:35,016 - Model - INFO - Training accuracy: 0.933563
+2026-04-08 17:29:35,525 - Model - INFO - ---- EPOCH 038 EVALUATION ----
+2026-04-08 17:43:16,097 - Model - INFO - eval mean loss: 0.850860
+2026-04-08 17:43:16,097 - Model - INFO - eval point avg class IoU: 0.516923
+2026-04-08 17:43:16,097 - Model - INFO - eval point accuracy: 0.820348
+2026-04-08 17:43:16,098 - Model - INFO - eval point avg class acc: 0.620136
+2026-04-08 17:43:16,098 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.090, IoU: 0.898 
+class floor          weight: 0.198, IoU: 0.961 
+class wall           weight: 0.167, IoU: 0.735 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.088 
+class window         weight: 0.019, IoU: 0.552 
+class door           weight: 0.033, IoU: 0.100 
+class table          weight: 0.031, IoU: 0.683 
+class chair          weight: 0.039, IoU: 0.707 
+class sofa           weight: 0.018, IoU: 0.388 
+class bookcase       weight: 0.003, IoU: 0.637 
+class board          weight: 0.110, IoU: 0.550 
+class clutter        weight: 0.012, IoU: 0.420 
+
+2026-04-08 17:43:16,098 - Model - INFO - Eval mean loss: 0.850860
+2026-04-08 17:43:16,098 - Model - INFO - Eval accuracy: 0.820348
+2026-04-08 17:43:16,098 - Model - INFO - Best mIoU: 0.522806
+2026-04-08 17:43:16,098 - Model - INFO - **** Epoch 39 (39/64) ****
+2026-04-08 17:43:16,098 - Model - INFO - Learning rate:0.000343
+2026-04-08 18:19:04,451 - Model - INFO - Training mean loss: 0.198812
+2026-04-08 18:19:04,451 - Model - INFO - Training accuracy: 0.933309
+2026-04-08 18:19:04,959 - Model - INFO - ---- EPOCH 039 EVALUATION ----
+2026-04-08 18:32:46,356 - Model - INFO - eval mean loss: 0.793589
+2026-04-08 18:32:46,357 - Model - INFO - eval point avg class IoU: 0.533383
+2026-04-08 18:32:46,357 - Model - INFO - eval point accuracy: 0.823429
+2026-04-08 18:32:46,357 - Model - INFO - eval point avg class acc: 0.616141
+2026-04-08 18:32:46,357 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.885 
+class floor          weight: 0.198, IoU: 0.970 
+class wall           weight: 0.166, IoU: 0.735 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.096 
+class window         weight: 0.018, IoU: 0.580 
+class door           weight: 0.034, IoU: 0.123 
+class table          weight: 0.030, IoU: 0.681 
+class chair          weight: 0.039, IoU: 0.760 
+class sofa           weight: 0.019, IoU: 0.455 
+class bookcase       weight: 0.003, IoU: 0.646 
+class board          weight: 0.108, IoU: 0.575 
+class clutter        weight: 0.011, IoU: 0.427 
+
+2026-04-08 18:32:46,357 - Model - INFO - Eval mean loss: 0.793589
+2026-04-08 18:32:46,357 - Model - INFO - Eval accuracy: 0.823429
+2026-04-08 18:32:46,357 - Model - INFO - Save model...
+2026-04-08 18:32:46,357 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/best_model.pth
+2026-04-08 18:32:46,695 - Model - INFO - Saving model....
+2026-04-08 18:32:46,695 - Model - INFO - Best mIoU: 0.533383
+2026-04-08 18:32:46,695 - Model - INFO - **** Epoch 40 (40/64) ****
+2026-04-08 18:32:46,695 - Model - INFO - Learning rate:0.000343
+2026-04-08 19:08:35,873 - Model - INFO - Training mean loss: 0.196794
+2026-04-08 19:08:35,873 - Model - INFO - Training accuracy: 0.933756
+2026-04-08 19:08:36,378 - Model - INFO - ---- EPOCH 040 EVALUATION ----
+2026-04-08 19:22:16,948 - Model - INFO - eval mean loss: 0.795467
+2026-04-08 19:22:16,949 - Model - INFO - eval point avg class IoU: 0.523377
+2026-04-08 19:22:16,949 - Model - INFO - eval point accuracy: 0.816027
+2026-04-08 19:22:16,949 - Model - INFO - eval point avg class acc: 0.623236
+2026-04-08 19:22:16,949 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.885 
+class floor          weight: 0.198, IoU: 0.971 
+class wall           weight: 0.168, IoU: 0.727 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.138 
+class window         weight: 0.017, IoU: 0.569 
+class door           weight: 0.033, IoU: 0.141 
+class table          weight: 0.030, IoU: 0.680 
+class chair          weight: 0.038, IoU: 0.725 
+class sofa           weight: 0.019, IoU: 0.374 
+class bookcase       weight: 0.003, IoU: 0.650 
+class board          weight: 0.109, IoU: 0.532 
+class clutter        weight: 0.012, IoU: 0.413 
+
+2026-04-08 19:22:16,949 - Model - INFO - Eval mean loss: 0.795467
+2026-04-08 19:22:16,949 - Model - INFO - Eval accuracy: 0.816027
+2026-04-08 19:22:16,949 - Model - INFO - Best mIoU: 0.533383
+2026-04-08 19:22:16,950 - Model - INFO - **** Epoch 41 (41/64) ****
+2026-04-08 19:22:16,950 - Model - INFO - Learning rate:0.000240
+2026-04-08 19:58:07,926 - Model - INFO - Training mean loss: 0.181153
+2026-04-08 19:58:07,926 - Model - INFO - Training accuracy: 0.938115
+2026-04-08 19:58:07,926 - Model - INFO - Save model...
+2026-04-08 19:58:07,926 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-08 19:58:08,252 - Model - INFO - Saving model....
+2026-04-08 19:58:08,775 - Model - INFO - ---- EPOCH 041 EVALUATION ----
+2026-04-08 20:11:49,851 - Model - INFO - eval mean loss: 0.896959
+2026-04-08 20:11:49,851 - Model - INFO - eval point avg class IoU: 0.509202
+2026-04-08 20:11:49,851 - Model - INFO - eval point accuracy: 0.802873
+2026-04-08 20:11:49,851 - Model - INFO - eval point avg class acc: 0.612649
+2026-04-08 20:11:49,852 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.093, IoU: 0.902 
+class floor          weight: 0.198, IoU: 0.962 
+class wall           weight: 0.168, IoU: 0.703 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.121 
+class window         weight: 0.018, IoU: 0.482 
+class door           weight: 0.034, IoU: 0.077 
+class table          weight: 0.029, IoU: 0.686 
+class chair          weight: 0.039, IoU: 0.735 
+class sofa           weight: 0.020, IoU: 0.431 
+class bookcase       weight: 0.003, IoU: 0.610 
+class board          weight: 0.108, IoU: 0.507 
+class clutter        weight: 0.011, IoU: 0.402 
+
+2026-04-08 20:11:49,852 - Model - INFO - Eval mean loss: 0.896959
+2026-04-08 20:11:49,852 - Model - INFO - Eval accuracy: 0.802873
+2026-04-08 20:11:49,852 - Model - INFO - Best mIoU: 0.533383
+2026-04-08 20:11:49,852 - Model - INFO - **** Epoch 42 (42/64) ****
+2026-04-08 20:11:49,852 - Model - INFO - Learning rate:0.000240
+2026-04-08 20:47:38,237 - Model - INFO - Training mean loss: 0.179151
+2026-04-08 20:47:38,238 - Model - INFO - Training accuracy: 0.939153
+2026-04-08 20:47:38,745 - Model - INFO - ---- EPOCH 042 EVALUATION ----
+2026-04-08 21:01:20,652 - Model - INFO - eval mean loss: 0.837624
+2026-04-08 21:01:20,652 - Model - INFO - eval point avg class IoU: 0.531481
+2026-04-08 21:01:20,652 - Model - INFO - eval point accuracy: 0.820382
+2026-04-08 21:01:20,652 - Model - INFO - eval point avg class acc: 0.629220
+2026-04-08 21:01:20,652 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.896 
+class floor          weight: 0.197, IoU: 0.969 
+class wall           weight: 0.166, IoU: 0.725 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.110 
+class window         weight: 0.018, IoU: 0.599 
+class door           weight: 0.033, IoU: 0.112 
+class table          weight: 0.031, IoU: 0.683 
+class chair          weight: 0.039, IoU: 0.722 
+class sofa           weight: 0.019, IoU: 0.432 
+class bookcase       weight: 0.003, IoU: 0.646 
+class board          weight: 0.109, IoU: 0.580 
+class clutter        weight: 0.012, IoU: 0.437 
+
+2026-04-08 21:01:20,653 - Model - INFO - Eval mean loss: 0.837624
+2026-04-08 21:01:20,653 - Model - INFO - Eval accuracy: 0.820382
+2026-04-08 21:01:20,653 - Model - INFO - Best mIoU: 0.533383
+2026-04-08 21:01:20,653 - Model - INFO - **** Epoch 43 (43/64) ****
+2026-04-08 21:01:20,653 - Model - INFO - Learning rate:0.000240
+2026-04-08 21:37:10,068 - Model - INFO - Training mean loss: 0.176872
+2026-04-08 21:37:10,068 - Model - INFO - Training accuracy: 0.939544
+2026-04-08 21:37:10,572 - Model - INFO - ---- EPOCH 043 EVALUATION ----
+2026-04-08 21:50:51,403 - Model - INFO - eval mean loss: 0.870078
+2026-04-08 21:50:51,403 - Model - INFO - eval point avg class IoU: 0.513768
+2026-04-08 21:50:51,403 - Model - INFO - eval point accuracy: 0.819719
+2026-04-08 21:50:51,404 - Model - INFO - eval point avg class acc: 0.607048
+2026-04-08 21:50:51,404 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.894 
+class floor          weight: 0.199, IoU: 0.967 
+class wall           weight: 0.168, IoU: 0.729 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.091 
+class window         weight: 0.018, IoU: 0.560 
+class door           weight: 0.034, IoU: 0.094 
+class table          weight: 0.030, IoU: 0.673 
+class chair          weight: 0.039, IoU: 0.698 
+class sofa           weight: 0.019, IoU: 0.393 
+class bookcase       weight: 0.003, IoU: 0.639 
+class board          weight: 0.109, IoU: 0.525 
+class clutter        weight: 0.011, IoU: 0.416 
+
+2026-04-08 21:50:51,404 - Model - INFO - Eval mean loss: 0.870078
+2026-04-08 21:50:51,404 - Model - INFO - Eval accuracy: 0.819719
+2026-04-08 21:50:51,404 - Model - INFO - Best mIoU: 0.533383
+2026-04-08 21:50:51,404 - Model - INFO - **** Epoch 44 (44/64) ****
+2026-04-08 21:50:51,404 - Model - INFO - Learning rate:0.000240
+2026-04-08 22:26:42,255 - Model - INFO - Training mean loss: 0.177653
+2026-04-08 22:26:42,255 - Model - INFO - Training accuracy: 0.939482
+2026-04-08 22:26:42,765 - Model - INFO - ---- EPOCH 044 EVALUATION ----
+2026-04-08 22:40:24,443 - Model - INFO - eval mean loss: 0.878958
+2026-04-08 22:40:24,443 - Model - INFO - eval point avg class IoU: 0.514364
+2026-04-08 22:40:24,443 - Model - INFO - eval point accuracy: 0.812999
+2026-04-08 22:40:24,443 - Model - INFO - eval point avg class acc: 0.613136
+2026-04-08 22:40:24,443 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.889 
+class floor          weight: 0.198, IoU: 0.963 
+class wall           weight: 0.167, IoU: 0.729 
+class beam           weight: 0.280, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.117 
+class window         weight: 0.019, IoU: 0.517 
+class door           weight: 0.033, IoU: 0.095 
+class table          weight: 0.031, IoU: 0.685 
+class chair          weight: 0.039, IoU: 0.727 
+class sofa           weight: 0.018, IoU: 0.388 
+class bookcase       weight: 0.003, IoU: 0.635 
+class board          weight: 0.110, IoU: 0.546 
+class clutter        weight: 0.011, IoU: 0.396 
+
+2026-04-08 22:40:24,443 - Model - INFO - Eval mean loss: 0.878958
+2026-04-08 22:40:24,443 - Model - INFO - Eval accuracy: 0.812999
+2026-04-08 22:40:24,443 - Model - INFO - Best mIoU: 0.533383
+2026-04-08 22:40:24,443 - Model - INFO - **** Epoch 45 (45/64) ****
+2026-04-08 22:40:24,443 - Model - INFO - Learning rate:0.000240
+2026-04-08 23:16:13,492 - Model - INFO - Training mean loss: 0.176466
+2026-04-08 23:16:13,492 - Model - INFO - Training accuracy: 0.939795
+2026-04-08 23:16:13,997 - Model - INFO - ---- EPOCH 045 EVALUATION ----
+2026-04-08 23:29:52,811 - Model - INFO - eval mean loss: 0.877527
+2026-04-08 23:29:52,811 - Model - INFO - eval point avg class IoU: 0.516280
+2026-04-08 23:29:52,811 - Model - INFO - eval point accuracy: 0.819124
+2026-04-08 23:29:52,811 - Model - INFO - eval point avg class acc: 0.616372
+2026-04-08 23:29:52,811 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.890 
+class floor          weight: 0.199, IoU: 0.965 
+class wall           weight: 0.170, IoU: 0.735 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.103 
+class window         weight: 0.018, IoU: 0.601 
+class door           weight: 0.033, IoU: 0.076 
+class table          weight: 0.030, IoU: 0.684 
+class chair          weight: 0.039, IoU: 0.757 
+class sofa           weight: 0.019, IoU: 0.321 
+class bookcase       weight: 0.003, IoU: 0.591 
+class board          weight: 0.107, IoU: 0.577 
+class clutter        weight: 0.011, IoU: 0.412 
+
+2026-04-08 23:29:52,812 - Model - INFO - Eval mean loss: 0.877527
+2026-04-08 23:29:52,812 - Model - INFO - Eval accuracy: 0.819124
+2026-04-08 23:29:52,812 - Model - INFO - Best mIoU: 0.533383
+2026-04-08 23:29:52,812 - Model - INFO - **** Epoch 46 (46/64) ****
+2026-04-08 23:29:52,812 - Model - INFO - Learning rate:0.000240
+2026-04-09 00:05:41,666 - Model - INFO - Training mean loss: 0.177274
+2026-04-09 00:05:41,666 - Model - INFO - Training accuracy: 0.939256
+2026-04-09 00:05:41,666 - Model - INFO - Save model...
+2026-04-09 00:05:41,666 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-09 00:05:42,007 - Model - INFO - Saving model....
+2026-04-09 00:05:42,819 - Model - INFO - ---- EPOCH 046 EVALUATION ----
+2026-04-09 00:19:22,407 - Model - INFO - eval mean loss: 0.883473
+2026-04-09 00:19:22,408 - Model - INFO - eval point avg class IoU: 0.514479
+2026-04-09 00:19:22,408 - Model - INFO - eval point accuracy: 0.806092
+2026-04-09 00:19:22,408 - Model - INFO - eval point avg class acc: 0.625358
+2026-04-09 00:19:22,408 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.890 
+class floor          weight: 0.200, IoU: 0.958 
+class wall           weight: 0.167, IoU: 0.710 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.121 
+class window         weight: 0.017, IoU: 0.555 
+class door           weight: 0.034, IoU: 0.091 
+class table          weight: 0.030, IoU: 0.696 
+class chair          weight: 0.039, IoU: 0.728 
+class sofa           weight: 0.019, IoU: 0.378 
+class bookcase       weight: 0.003, IoU: 0.638 
+class board          weight: 0.107, IoU: 0.528 
+class clutter        weight: 0.011, IoU: 0.394 
+
+2026-04-09 00:19:22,408 - Model - INFO - Eval mean loss: 0.883473
+2026-04-09 00:19:22,408 - Model - INFO - Eval accuracy: 0.806092
+2026-04-09 00:19:22,408 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 00:19:22,408 - Model - INFO - **** Epoch 47 (47/64) ****
+2026-04-09 00:19:22,408 - Model - INFO - Learning rate:0.000240
+2026-04-09 00:55:11,010 - Model - INFO - Training mean loss: 0.176827
+2026-04-09 00:55:11,010 - Model - INFO - Training accuracy: 0.939633
+2026-04-09 00:55:11,519 - Model - INFO - ---- EPOCH 047 EVALUATION ----
+2026-04-09 01:08:52,339 - Model - INFO - eval mean loss: 0.893391
+2026-04-09 01:08:52,340 - Model - INFO - eval point avg class IoU: 0.509102
+2026-04-09 01:08:52,340 - Model - INFO - eval point accuracy: 0.818253
+2026-04-09 01:08:52,340 - Model - INFO - eval point avg class acc: 0.594144
+2026-04-09 01:08:52,340 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.090, IoU: 0.892 
+class floor          weight: 0.197, IoU: 0.954 
+class wall           weight: 0.166, IoU: 0.731 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.106 
+class window         weight: 0.018, IoU: 0.532 
+class door           weight: 0.033, IoU: 0.085 
+class table          weight: 0.032, IoU: 0.669 
+class chair          weight: 0.040, IoU: 0.723 
+class sofa           weight: 0.019, IoU: 0.312 
+class bookcase       weight: 0.003, IoU: 0.643 
+class board          weight: 0.109, IoU: 0.559 
+class clutter        weight: 0.011, IoU: 0.412 
+
+2026-04-09 01:08:52,340 - Model - INFO - Eval mean loss: 0.893391
+2026-04-09 01:08:52,340 - Model - INFO - Eval accuracy: 0.818253
+2026-04-09 01:08:52,340 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 01:08:52,340 - Model - INFO - **** Epoch 48 (48/64) ****
+2026-04-09 01:08:52,340 - Model - INFO - Learning rate:0.000240
+2026-04-09 01:44:42,865 - Model - INFO - Training mean loss: 0.176094
+2026-04-09 01:44:42,865 - Model - INFO - Training accuracy: 0.939803
+2026-04-09 01:44:43,674 - Model - INFO - ---- EPOCH 048 EVALUATION ----
+2026-04-09 01:58:27,585 - Model - INFO - eval mean loss: 0.831327
+2026-04-09 01:58:27,585 - Model - INFO - eval point avg class IoU: 0.520576
+2026-04-09 01:58:27,585 - Model - INFO - eval point accuracy: 0.820909
+2026-04-09 01:58:27,585 - Model - INFO - eval point avg class acc: 0.626706
+2026-04-09 01:58:27,585 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.090, IoU: 0.898 
+class floor          weight: 0.198, IoU: 0.970 
+class wall           weight: 0.168, IoU: 0.735 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.078 
+class window         weight: 0.018, IoU: 0.563 
+class door           weight: 0.033, IoU: 0.169 
+class table          weight: 0.031, IoU: 0.670 
+class chair          weight: 0.038, IoU: 0.728 
+class sofa           weight: 0.019, IoU: 0.366 
+class bookcase       weight: 0.003, IoU: 0.638 
+class board          weight: 0.109, IoU: 0.530 
+class clutter        weight: 0.011, IoU: 0.423 
+
+2026-04-09 01:58:27,585 - Model - INFO - Eval mean loss: 0.831327
+2026-04-09 01:58:27,585 - Model - INFO - Eval accuracy: 0.820909
+2026-04-09 01:58:27,585 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 01:58:27,585 - Model - INFO - **** Epoch 49 (49/64) ****
+2026-04-09 01:58:27,586 - Model - INFO - Learning rate:0.000240
+2026-04-09 02:34:16,585 - Model - INFO - Training mean loss: 0.174768
+2026-04-09 02:34:16,585 - Model - INFO - Training accuracy: 0.940464
+2026-04-09 02:34:17,089 - Model - INFO - ---- EPOCH 049 EVALUATION ----
+2026-04-09 02:47:58,542 - Model - INFO - eval mean loss: 0.930172
+2026-04-09 02:47:58,542 - Model - INFO - eval point avg class IoU: 0.496344
+2026-04-09 02:47:58,542 - Model - INFO - eval point accuracy: 0.818272
+2026-04-09 02:47:58,542 - Model - INFO - eval point avg class acc: 0.590881
+2026-04-09 02:47:58,542 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.882 
+class floor          weight: 0.198, IoU: 0.960 
+class wall           weight: 0.167, IoU: 0.737 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.075 
+class window         weight: 0.018, IoU: 0.519 
+class door           weight: 0.033, IoU: 0.092 
+class table          weight: 0.030, IoU: 0.661 
+class chair          weight: 0.039, IoU: 0.724 
+class sofa           weight: 0.019, IoU: 0.255 
+class bookcase       weight: 0.003, IoU: 0.618 
+class board          weight: 0.108, IoU: 0.500 
+class clutter        weight: 0.012, IoU: 0.430 
+
+2026-04-09 02:47:58,542 - Model - INFO - Eval mean loss: 0.930172
+2026-04-09 02:47:58,542 - Model - INFO - Eval accuracy: 0.818272
+2026-04-09 02:47:58,542 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 02:47:58,542 - Model - INFO - **** Epoch 50 (50/64) ****
+2026-04-09 02:47:58,542 - Model - INFO - Learning rate:0.000240
+2026-04-09 03:23:51,358 - Model - INFO - Training mean loss: 0.175936
+2026-04-09 03:23:51,358 - Model - INFO - Training accuracy: 0.939920
+2026-04-09 03:23:51,860 - Model - INFO - ---- EPOCH 050 EVALUATION ----
+2026-04-09 03:37:32,984 - Model - INFO - eval mean loss: 0.849598
+2026-04-09 03:37:32,984 - Model - INFO - eval point avg class IoU: 0.521613
+2026-04-09 03:37:32,984 - Model - INFO - eval point accuracy: 0.823798
+2026-04-09 03:37:32,985 - Model - INFO - eval point avg class acc: 0.621492
+2026-04-09 03:37:32,985 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.893 
+class floor          weight: 0.199, IoU: 0.969 
+class wall           weight: 0.167, IoU: 0.738 
+class beam           weight: 0.280, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.098 
+class window         weight: 0.018, IoU: 0.544 
+class door           weight: 0.034, IoU: 0.112 
+class table          weight: 0.030, IoU: 0.671 
+class chair          weight: 0.039, IoU: 0.739 
+class sofa           weight: 0.019, IoU: 0.351 
+class bookcase       weight: 0.003, IoU: 0.646 
+class board          weight: 0.107, IoU: 0.595 
+class clutter        weight: 0.012, IoU: 0.424 
+
+2026-04-09 03:37:32,985 - Model - INFO - Eval mean loss: 0.849598
+2026-04-09 03:37:32,985 - Model - INFO - Eval accuracy: 0.823798
+2026-04-09 03:37:32,985 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 03:37:32,985 - Model - INFO - **** Epoch 51 (51/64) ****
+2026-04-09 03:37:32,985 - Model - INFO - Learning rate:0.000168
+2026-04-09 04:13:23,491 - Model - INFO - Training mean loss: 0.163882
+2026-04-09 04:13:23,491 - Model - INFO - Training accuracy: 0.943528
+2026-04-09 04:13:23,491 - Model - INFO - Save model...
+2026-04-09 04:13:23,491 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-09 04:13:23,760 - Model - INFO - Saving model....
+2026-04-09 04:13:24,559 - Model - INFO - ---- EPOCH 051 EVALUATION ----
+2026-04-09 04:27:06,566 - Model - INFO - eval mean loss: 0.842530
+2026-04-09 04:27:06,566 - Model - INFO - eval point avg class IoU: 0.509952
+2026-04-09 04:27:06,566 - Model - INFO - eval point accuracy: 0.819471
+2026-04-09 04:27:06,566 - Model - INFO - eval point avg class acc: 0.641587
+2026-04-09 04:27:06,566 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.093, IoU: 0.886 
+class floor          weight: 0.199, IoU: 0.957 
+class wall           weight: 0.168, IoU: 0.735 
+class beam           weight: 0.278, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.082 
+class window         weight: 0.019, IoU: 0.543 
+class door           weight: 0.033, IoU: 0.117 
+class table          weight: 0.030, IoU: 0.687 
+class chair          weight: 0.039, IoU: 0.757 
+class sofa           weight: 0.019, IoU: 0.310 
+class bookcase       weight: 0.003, IoU: 0.643 
+class board          weight: 0.109, IoU: 0.486 
+class clutter        weight: 0.011, IoU: 0.426 
+
+2026-04-09 04:27:06,566 - Model - INFO - Eval mean loss: 0.842530
+2026-04-09 04:27:06,566 - Model - INFO - Eval accuracy: 0.819471
+2026-04-09 04:27:06,566 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 04:27:06,566 - Model - INFO - **** Epoch 52 (52/64) ****
+2026-04-09 04:27:06,566 - Model - INFO - Learning rate:0.000168
+2026-04-09 05:02:57,359 - Model - INFO - Training mean loss: 0.161096
+2026-04-09 05:02:57,359 - Model - INFO - Training accuracy: 0.944254
+2026-04-09 05:02:57,867 - Model - INFO - ---- EPOCH 052 EVALUATION ----
+2026-04-09 05:16:37,065 - Model - INFO - eval mean loss: 0.921222
+2026-04-09 05:16:37,066 - Model - INFO - eval point avg class IoU: 0.501704
+2026-04-09 05:16:37,066 - Model - INFO - eval point accuracy: 0.815079
+2026-04-09 05:16:37,066 - Model - INFO - eval point avg class acc: 0.583843
+2026-04-09 05:16:37,066 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.894 
+class floor          weight: 0.198, IoU: 0.958 
+class wall           weight: 0.166, IoU: 0.734 
+class beam           weight: 0.283, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.048 
+class window         weight: 0.017, IoU: 0.464 
+class door           weight: 0.032, IoU: 0.115 
+class table          weight: 0.030, IoU: 0.659 
+class chair          weight: 0.039, IoU: 0.698 
+class sofa           weight: 0.018, IoU: 0.344 
+class bookcase       weight: 0.003, IoU: 0.659 
+class board          weight: 0.110, IoU: 0.557 
+class clutter        weight: 0.012, IoU: 0.392 
+
+2026-04-09 05:16:37,066 - Model - INFO - Eval mean loss: 0.921222
+2026-04-09 05:16:37,066 - Model - INFO - Eval accuracy: 0.815079
+2026-04-09 05:16:37,066 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 05:16:37,066 - Model - INFO - **** Epoch 53 (53/64) ****
+2026-04-09 05:16:37,066 - Model - INFO - Learning rate:0.000168
+2026-04-09 05:52:27,781 - Model - INFO - Training mean loss: 0.160937
+2026-04-09 05:52:27,782 - Model - INFO - Training accuracy: 0.944517
+2026-04-09 05:52:28,589 - Model - INFO - ---- EPOCH 053 EVALUATION ----
+2026-04-09 06:06:08,862 - Model - INFO - eval mean loss: 0.865786
+2026-04-09 06:06:08,862 - Model - INFO - eval point avg class IoU: 0.525707
+2026-04-09 06:06:08,862 - Model - INFO - eval point accuracy: 0.822435
+2026-04-09 06:06:08,862 - Model - INFO - eval point avg class acc: 0.617967
+2026-04-09 06:06:08,862 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.892 
+class floor          weight: 0.199, IoU: 0.967 
+class wall           weight: 0.169, IoU: 0.723 
+class beam           weight: 0.277, IoU: 0.001 
+class column         weight: 0.000, IoU: 0.090 
+class window         weight: 0.019, IoU: 0.582 
+class door           weight: 0.035, IoU: 0.130 
+class table          weight: 0.031, IoU: 0.693 
+class chair          weight: 0.038, IoU: 0.727 
+class sofa           weight: 0.019, IoU: 0.355 
+class bookcase       weight: 0.003, IoU: 0.646 
+class board          weight: 0.107, IoU: 0.589 
+class clutter        weight: 0.011, IoU: 0.441 
+
+2026-04-09 06:06:08,863 - Model - INFO - Eval mean loss: 0.865786
+2026-04-09 06:06:08,863 - Model - INFO - Eval accuracy: 0.822435
+2026-04-09 06:06:08,863 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 06:06:08,863 - Model - INFO - **** Epoch 54 (54/64) ****
+2026-04-09 06:06:08,863 - Model - INFO - Learning rate:0.000168
+2026-04-09 06:41:59,541 - Model - INFO - Training mean loss: 0.160380
+2026-04-09 06:41:59,541 - Model - INFO - Training accuracy: 0.944728
+2026-04-09 06:42:00,053 - Model - INFO - ---- EPOCH 054 EVALUATION ----
+2026-04-09 06:55:40,443 - Model - INFO - eval mean loss: 0.827991
+2026-04-09 06:55:40,444 - Model - INFO - eval point avg class IoU: 0.516799
+2026-04-09 06:55:40,444 - Model - INFO - eval point accuracy: 0.823767
+2026-04-09 06:55:40,444 - Model - INFO - eval point avg class acc: 0.611469
+2026-04-09 06:55:40,444 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.895 
+class floor          weight: 0.198, IoU: 0.958 
+class wall           weight: 0.167, IoU: 0.728 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.102 
+class window         weight: 0.018, IoU: 0.554 
+class door           weight: 0.034, IoU: 0.129 
+class table          weight: 0.030, IoU: 0.668 
+class chair          weight: 0.039, IoU: 0.730 
+class sofa           weight: 0.019, IoU: 0.345 
+class bookcase       weight: 0.003, IoU: 0.648 
+class board          weight: 0.108, IoU: 0.521 
+class clutter        weight: 0.011, IoU: 0.442 
+
+2026-04-09 06:55:40,444 - Model - INFO - Eval mean loss: 0.827991
+2026-04-09 06:55:40,444 - Model - INFO - Eval accuracy: 0.823767
+2026-04-09 06:55:40,444 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 06:55:40,444 - Model - INFO - **** Epoch 55 (55/64) ****
+2026-04-09 06:55:40,444 - Model - INFO - Learning rate:0.000168
+2026-04-09 07:31:28,213 - Model - INFO - Training mean loss: 0.159060
+2026-04-09 07:31:28,213 - Model - INFO - Training accuracy: 0.944978
+2026-04-09 07:31:28,723 - Model - INFO - ---- EPOCH 055 EVALUATION ----
+2026-04-09 07:45:09,972 - Model - INFO - eval mean loss: 0.902787
+2026-04-09 07:45:09,972 - Model - INFO - eval point avg class IoU: 0.514701
+2026-04-09 07:45:09,972 - Model - INFO - eval point accuracy: 0.819765
+2026-04-09 07:45:09,972 - Model - INFO - eval point avg class acc: 0.604322
+2026-04-09 07:45:09,972 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.889 
+class floor          weight: 0.198, IoU: 0.959 
+class wall           weight: 0.168, IoU: 0.722 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.111 
+class window         weight: 0.018, IoU: 0.562 
+class door           weight: 0.033, IoU: 0.095 
+class table          weight: 0.030, IoU: 0.664 
+class chair          weight: 0.038, IoU: 0.748 
+class sofa           weight: 0.019, IoU: 0.307 
+class bookcase       weight: 0.003, IoU: 0.636 
+class board          weight: 0.111, IoU: 0.571 
+class clutter        weight: 0.012, IoU: 0.427 
+
+2026-04-09 07:45:09,972 - Model - INFO - Eval mean loss: 0.902787
+2026-04-09 07:45:09,973 - Model - INFO - Eval accuracy: 0.819765
+2026-04-09 07:45:09,973 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 07:45:09,973 - Model - INFO - **** Epoch 56 (56/64) ****
+2026-04-09 07:45:09,973 - Model - INFO - Learning rate:0.000168
+2026-04-09 08:21:01,855 - Model - INFO - Training mean loss: 0.161605
+2026-04-09 08:21:01,855 - Model - INFO - Training accuracy: 0.944359
+2026-04-09 08:21:01,856 - Model - INFO - Save model...
+2026-04-09 08:21:01,856 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-09 08:21:02,052 - Model - INFO - Saving model....
+2026-04-09 08:21:02,576 - Model - INFO - ---- EPOCH 056 EVALUATION ----
+2026-04-09 08:34:43,231 - Model - INFO - eval mean loss: 0.807956
+2026-04-09 08:34:43,231 - Model - INFO - eval point avg class IoU: 0.529194
+2026-04-09 08:34:43,231 - Model - INFO - eval point accuracy: 0.822394
+2026-04-09 08:34:43,231 - Model - INFO - eval point avg class acc: 0.621415
+2026-04-09 08:34:43,231 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.895 
+class floor          weight: 0.197, IoU: 0.958 
+class wall           weight: 0.166, IoU: 0.737 
+class beam           weight: 0.283, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.149 
+class window         weight: 0.018, IoU: 0.569 
+class door           weight: 0.032, IoU: 0.130 
+class table          weight: 0.030, IoU: 0.679 
+class chair          weight: 0.038, IoU: 0.753 
+class sofa           weight: 0.019, IoU: 0.409 
+class bookcase       weight: 0.003, IoU: 0.639 
+class board          weight: 0.110, IoU: 0.539 
+class clutter        weight: 0.012, IoU: 0.422 
+
+2026-04-09 08:34:43,231 - Model - INFO - Eval mean loss: 0.807956
+2026-04-09 08:34:43,232 - Model - INFO - Eval accuracy: 0.822394
+2026-04-09 08:34:43,232 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 08:34:43,232 - Model - INFO - **** Epoch 57 (57/64) ****
+2026-04-09 08:34:43,232 - Model - INFO - Learning rate:0.000168
+2026-04-09 09:10:34,095 - Model - INFO - Training mean loss: 0.158512
+2026-04-09 09:10:34,096 - Model - INFO - Training accuracy: 0.945101
+2026-04-09 09:10:34,599 - Model - INFO - ---- EPOCH 057 EVALUATION ----
+2026-04-09 09:24:17,911 - Model - INFO - eval mean loss: 0.899976
+2026-04-09 09:24:17,911 - Model - INFO - eval point avg class IoU: 0.509393
+2026-04-09 09:24:17,911 - Model - INFO - eval point accuracy: 0.819934
+2026-04-09 09:24:17,911 - Model - INFO - eval point avg class acc: 0.592618
+2026-04-09 09:24:17,911 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.090, IoU: 0.887 
+class floor          weight: 0.199, IoU: 0.947 
+class wall           weight: 0.168, IoU: 0.746 
+class beam           weight: 0.281, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.026 
+class window         weight: 0.018, IoU: 0.540 
+class door           weight: 0.033, IoU: 0.153 
+class table          weight: 0.030, IoU: 0.673 
+class chair          weight: 0.039, IoU: 0.731 
+class sofa           weight: 0.019, IoU: 0.310 
+class bookcase       weight: 0.003, IoU: 0.637 
+class board          weight: 0.109, IoU: 0.575 
+class clutter        weight: 0.012, IoU: 0.398 
+
+2026-04-09 09:24:17,912 - Model - INFO - Eval mean loss: 0.899976
+2026-04-09 09:24:17,912 - Model - INFO - Eval accuracy: 0.819934
+2026-04-09 09:24:17,912 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 09:24:17,912 - Model - INFO - **** Epoch 58 (58/64) ****
+2026-04-09 09:24:17,912 - Model - INFO - Learning rate:0.000168
+2026-04-09 10:00:06,193 - Model - INFO - Training mean loss: 0.159838
+2026-04-09 10:00:06,193 - Model - INFO - Training accuracy: 0.944681
+2026-04-09 10:00:06,698 - Model - INFO - ---- EPOCH 058 EVALUATION ----
+2026-04-09 10:13:48,126 - Model - INFO - eval mean loss: 0.890186
+2026-04-09 10:13:48,126 - Model - INFO - eval point avg class IoU: 0.514902
+2026-04-09 10:13:48,126 - Model - INFO - eval point accuracy: 0.816711
+2026-04-09 10:13:48,126 - Model - INFO - eval point avg class acc: 0.609820
+2026-04-09 10:13:48,126 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.887 
+class floor          weight: 0.198, IoU: 0.947 
+class wall           weight: 0.168, IoU: 0.722 
+class beam           weight: 0.278, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.113 
+class window         weight: 0.019, IoU: 0.573 
+class door           weight: 0.034, IoU: 0.084 
+class table          weight: 0.031, IoU: 0.677 
+class chair          weight: 0.039, IoU: 0.739 
+class sofa           weight: 0.019, IoU: 0.355 
+class bookcase       weight: 0.003, IoU: 0.658 
+class board          weight: 0.109, IoU: 0.521 
+class clutter        weight: 0.012, IoU: 0.418 
+
+2026-04-09 10:13:48,127 - Model - INFO - Eval mean loss: 0.890186
+2026-04-09 10:13:48,127 - Model - INFO - Eval accuracy: 0.816711
+2026-04-09 10:13:48,127 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 10:13:48,127 - Model - INFO - **** Epoch 59 (59/64) ****
+2026-04-09 10:13:48,127 - Model - INFO - Learning rate:0.000168
+2026-04-09 10:49:36,791 - Model - INFO - Training mean loss: 0.158762
+2026-04-09 10:49:36,791 - Model - INFO - Training accuracy: 0.945133
+2026-04-09 10:49:37,301 - Model - INFO - ---- EPOCH 059 EVALUATION ----
+2026-04-09 11:03:18,439 - Model - INFO - eval mean loss: 0.943534
+2026-04-09 11:03:18,439 - Model - INFO - eval point avg class IoU: 0.499392
+2026-04-09 11:03:18,439 - Model - INFO - eval point accuracy: 0.811705
+2026-04-09 11:03:18,439 - Model - INFO - eval point avg class acc: 0.599477
+2026-04-09 11:03:18,439 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.899 
+class floor          weight: 0.199, IoU: 0.957 
+class wall           weight: 0.168, IoU: 0.713 
+class beam           weight: 0.282, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.092 
+class window         weight: 0.020, IoU: 0.428 
+class door           weight: 0.032, IoU: 0.089 
+class table          weight: 0.029, IoU: 0.682 
+class chair          weight: 0.038, IoU: 0.728 
+class sofa           weight: 0.019, IoU: 0.309 
+class bookcase       weight: 0.003, IoU: 0.640 
+class board          weight: 0.107, IoU: 0.545 
+class clutter        weight: 0.011, IoU: 0.410 
+
+2026-04-09 11:03:18,439 - Model - INFO - Eval mean loss: 0.943534
+2026-04-09 11:03:18,439 - Model - INFO - Eval accuracy: 0.811705
+2026-04-09 11:03:18,439 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 11:03:18,439 - Model - INFO - **** Epoch 60 (60/64) ****
+2026-04-09 11:03:18,439 - Model - INFO - Learning rate:0.000168
+2026-04-09 11:39:07,129 - Model - INFO - Training mean loss: 0.158534
+2026-04-09 11:39:07,129 - Model - INFO - Training accuracy: 0.945177
+2026-04-09 11:39:07,633 - Model - INFO - ---- EPOCH 060 EVALUATION ----
+2026-04-09 11:52:48,325 - Model - INFO - eval mean loss: 0.881258
+2026-04-09 11:52:48,325 - Model - INFO - eval point avg class IoU: 0.520602
+2026-04-09 11:52:48,325 - Model - INFO - eval point accuracy: 0.814139
+2026-04-09 11:52:48,325 - Model - INFO - eval point avg class acc: 0.617679
+2026-04-09 11:52:48,325 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.886 
+class floor          weight: 0.199, IoU: 0.967 
+class wall           weight: 0.167, IoU: 0.716 
+class beam           weight: 0.278, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.091 
+class window         weight: 0.019, IoU: 0.598 
+class door           weight: 0.035, IoU: 0.110 
+class table          weight: 0.031, IoU: 0.682 
+class chair          weight: 0.039, IoU: 0.737 
+class sofa           weight: 0.018, IoU: 0.394 
+class bookcase       weight: 0.003, IoU: 0.630 
+class board          weight: 0.108, IoU: 0.547 
+class clutter        weight: 0.011, IoU: 0.409 
+
+2026-04-09 11:52:48,326 - Model - INFO - Eval mean loss: 0.881258
+2026-04-09 11:52:48,326 - Model - INFO - Eval accuracy: 0.814139
+2026-04-09 11:52:48,326 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 11:52:48,326 - Model - INFO - **** Epoch 61 (61/64) ****
+2026-04-09 11:52:48,326 - Model - INFO - Learning rate:0.000118
+2026-04-09 12:28:37,774 - Model - INFO - Training mean loss: 0.148333
+2026-04-09 12:28:37,774 - Model - INFO - Training accuracy: 0.948122
+2026-04-09 12:28:37,774 - Model - INFO - Save model...
+2026-04-09 12:28:37,774 - Model - INFO - Saving at log/sem_seg/pointnet2_v5/checkpoints/model.pth
+2026-04-09 12:28:38,095 - Model - INFO - Saving model....
+2026-04-09 12:28:38,619 - Model - INFO - ---- EPOCH 061 EVALUATION ----
+2026-04-09 12:42:21,140 - Model - INFO - eval mean loss: 0.848646
+2026-04-09 12:42:21,141 - Model - INFO - eval point avg class IoU: 0.521956
+2026-04-09 12:42:21,141 - Model - INFO - eval point accuracy: 0.817947
+2026-04-09 12:42:21,141 - Model - INFO - eval point avg class acc: 0.629440
+2026-04-09 12:42:21,141 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.894 
+class floor          weight: 0.199, IoU: 0.963 
+class wall           weight: 0.168, IoU: 0.732 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.114 
+class window         weight: 0.019, IoU: 0.593 
+class door           weight: 0.034, IoU: 0.119 
+class table          weight: 0.029, IoU: 0.670 
+class chair          weight: 0.039, IoU: 0.743 
+class sofa           weight: 0.019, IoU: 0.375 
+class bookcase       weight: 0.003, IoU: 0.637 
+class board          weight: 0.109, IoU: 0.539 
+class clutter        weight: 0.012, IoU: 0.405 
+
+2026-04-09 12:42:21,141 - Model - INFO - Eval mean loss: 0.848646
+2026-04-09 12:42:21,142 - Model - INFO - Eval accuracy: 0.817947
+2026-04-09 12:42:21,142 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 12:42:21,142 - Model - INFO - **** Epoch 62 (62/64) ****
+2026-04-09 12:42:21,142 - Model - INFO - Learning rate:0.000118
+2026-04-09 13:18:11,368 - Model - INFO - Training mean loss: 0.149321
+2026-04-09 13:18:11,369 - Model - INFO - Training accuracy: 0.947965
+2026-04-09 13:18:11,876 - Model - INFO - ---- EPOCH 062 EVALUATION ----
+2026-04-09 13:31:52,782 - Model - INFO - eval mean loss: 0.926920
+2026-04-09 13:31:52,782 - Model - INFO - eval point avg class IoU: 0.514295
+2026-04-09 13:31:52,782 - Model - INFO - eval point accuracy: 0.822262
+2026-04-09 13:31:52,782 - Model - INFO - eval point avg class acc: 0.594913
+2026-04-09 13:31:52,782 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.092, IoU: 0.900 
+class floor          weight: 0.199, IoU: 0.965 
+class wall           weight: 0.169, IoU: 0.732 
+class beam           weight: 0.280, IoU: 0.001 
+class column         weight: 0.000, IoU: 0.099 
+class window         weight: 0.017, IoU: 0.522 
+class door           weight: 0.032, IoU: 0.086 
+class table          weight: 0.030, IoU: 0.685 
+class chair          weight: 0.039, IoU: 0.743 
+class sofa           weight: 0.019, IoU: 0.350 
+class bookcase       weight: 0.003, IoU: 0.633 
+class board          weight: 0.109, IoU: 0.550 
+class clutter        weight: 0.011, IoU: 0.419 
+
+2026-04-09 13:31:52,782 - Model - INFO - Eval mean loss: 0.926920
+2026-04-09 13:31:52,783 - Model - INFO - Eval accuracy: 0.822262
+2026-04-09 13:31:52,783 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 13:31:52,783 - Model - INFO - **** Epoch 63 (63/64) ****
+2026-04-09 13:31:52,783 - Model - INFO - Learning rate:0.000118
+2026-04-09 14:07:41,553 - Model - INFO - Training mean loss: 0.147563
+2026-04-09 14:07:41,553 - Model - INFO - Training accuracy: 0.948504
+2026-04-09 14:07:42,361 - Model - INFO - ---- EPOCH 063 EVALUATION ----
+2026-04-09 14:21:22,672 - Model - INFO - eval mean loss: 0.909646
+2026-04-09 14:21:22,673 - Model - INFO - eval point avg class IoU: 0.523476
+2026-04-09 14:21:22,673 - Model - INFO - eval point accuracy: 0.820987
+2026-04-09 14:21:22,673 - Model - INFO - eval point avg class acc: 0.610043
+2026-04-09 14:21:22,673 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.091, IoU: 0.897 
+class floor          weight: 0.198, IoU: 0.963 
+class wall           weight: 0.167, IoU: 0.728 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.123 
+class window         weight: 0.019, IoU: 0.565 
+class door           weight: 0.033, IoU: 0.080 
+class table          weight: 0.032, IoU: 0.677 
+class chair          weight: 0.039, IoU: 0.735 
+class sofa           weight: 0.019, IoU: 0.389 
+class bookcase       weight: 0.003, IoU: 0.646 
+class board          weight: 0.109, IoU: 0.582 
+class clutter        weight: 0.011, IoU: 0.421 
+
+2026-04-09 14:21:22,673 - Model - INFO - Eval mean loss: 0.909646
+2026-04-09 14:21:22,673 - Model - INFO - Eval accuracy: 0.820987
+2026-04-09 14:21:22,673 - Model - INFO - Best mIoU: 0.533383
+2026-04-09 14:21:22,673 - Model - INFO - **** Epoch 64 (64/64) ****
+2026-04-09 14:21:22,673 - Model - INFO - Learning rate:0.000118
+2026-04-09 14:57:12,065 - Model - INFO - Training mean loss: 0.148261
+2026-04-09 14:57:12,065 - Model - INFO - Training accuracy: 0.948237
+2026-04-09 14:57:12,569 - Model - INFO - ---- EPOCH 064 EVALUATION ----
+2026-04-09 15:10:54,257 - Model - INFO - eval mean loss: 0.900603
+2026-04-09 15:10:54,258 - Model - INFO - eval point avg class IoU: 0.517865
+2026-04-09 15:10:54,258 - Model - INFO - eval point accuracy: 0.821503
+2026-04-09 15:10:54,258 - Model - INFO - eval point avg class acc: 0.605898
+2026-04-09 15:10:54,258 - Model - INFO - ------- IoU --------
+class ceiling        weight: 0.090, IoU: 0.891 
+class floor          weight: 0.199, IoU: 0.960 
+class wall           weight: 0.168, IoU: 0.730 
+class beam           weight: 0.279, IoU: 0.000 
+class column         weight: 0.000, IoU: 0.097 
+class window         weight: 0.019, IoU: 0.536 
+class door           weight: 0.032, IoU: 0.115 
+class table          weight: 0.031, IoU: 0.692 
+class chair          weight: 0.040, IoU: 0.760 
+class sofa           weight: 0.019, IoU: 0.325 
+class bookcase       weight: 0.003, IoU: 0.661 
+class board          weight: 0.110, IoU: 0.548 
+class clutter        weight: 0.011, IoU: 0.417 
+
+2026-04-09 15:10:54,258 - Model - INFO - Eval mean loss: 0.900603
+2026-04-09 15:10:54,258 - Model - INFO - Eval accuracy: 0.821503
+2026-04-09 15:10:54,258 - Model - INFO - Best mIoU: 0.533383
+2026-04-10 10:20:56,898 - Model - INFO - PARAMETER ...
+2026-04-10 10:20:56,898 - Model - INFO - Namespace(model='pointnet2_sem_seg_msg', batch_size=8, epoch=64, learning_rate=0.001, gpu='0', optimizer='Adam', log_dir='pointnet2_v5', decay_rate=0.001, npoint=4096, step_size=10, lr_decay=0.7, test_area=5)
+2026-04-10 10:21:14,016 - Model - INFO - The number of training data is: 47623
+2026-04-10 10:21:14,016 - Model - INFO - The number of test data is: 19146
+2026-04-10 10:21:14,098 - Model - INFO - Use pretrain model
+2026-04-10 10:21:14,707 - Model - INFO - **** Epoch 1 (39/64) ****
+2026-04-10 10:21:14,707 - Model - INFO - Learning rate:0.000343
+2026-04-10 10:57:27,333 - Model - INFO - Training mean loss: 0.217527
+2026-04-10 10:57:27,333 - Model - INFO - Training accuracy: 0.929833
+2026-04-10 10:57:27,837 - Model - INFO - ---- EPOCH 001 EVALUATION ----

@@ -22,6 +22,8 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT_DIR = BASE_DIR
 sys.path.append(os.path.join(ROOT_DIR, 'models'))
 
+DEVICE = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
+
 classes = ['ceiling', 'floor', 'wall', 'beam', 'column', 'window', 'door', 'table', 'chair', 'sofa', 'bookcase',
            'board', 'clutter']
 class2label = {cls: i for i, cls in enumerate(classes)}
@@ -95,7 +97,7 @@ def main(args):
     log_string('PARAMETER ...')
     log_string(args)
 
-    root = 'D:/stanford_indoor3d/'
+    root = '/home/dmytro/stanford_indoor3d/'
     NUM_CLASSES = 13
     NUM_POINT = args.npoint
     BATCH_SIZE = args.batch_size
@@ -107,12 +109,13 @@ def main(args):
     TEST_DATASET = S3DISDataset(split='test', data_root=root, num_point=NUM_POINT, test_area=args.test_area,
                                 block_size=1.0, sample_rate=1.0, transform=None)
 
-    trainDataLoader = torch.utils.data.DataLoader(TRAIN_DATASET, batch_size=BATCH_SIZE, shuffle=True, num_workers=0,
-                                                  pin_memory=True, drop_last=True,
+    pin_memory = torch.cuda.is_available()
+    trainDataLoader = torch.utils.data.DataLoader(TRAIN_DATASET, batch_size=BATCH_SIZE, shuffle=True, num_workers=4,
+                                                  pin_memory=pin_memory, drop_last=True,
                                                   worker_init_fn=worker_init_fn)
-    testDataLoader = torch.utils.data.DataLoader(TEST_DATASET, batch_size=BATCH_SIZE, shuffle=False, num_workers=0,
-                                                 pin_memory=True, drop_last=True)
-    weights = torch.Tensor(TRAIN_DATASET.labelweights).cuda()
+    testDataLoader = torch.utils.data.DataLoader(TEST_DATASET, batch_size=BATCH_SIZE, shuffle=False, num_workers=4,
+                                                 pin_memory=pin_memory, drop_last=True)
+    weights = torch.Tensor(TRAIN_DATASET.labelweights).to(DEVICE)
 
 
     log_string("The number of training data is: %d" % len(TRAIN_DATASET))
@@ -123,8 +126,8 @@ def main(args):
     shutil.copy('models/%s.py' % args.model, str(experiment_dir))
     shutil.copy('models/pointnet2_utils.py', str(experiment_dir))
 
-    classifier = MODEL.get_model(NUM_CLASSES).cuda()
-    criterion = MODEL.get_loss().cuda()
+    classifier = MODEL.get_model(NUM_CLASSES).to(DEVICE)
+    criterion = MODEL.get_loss().to(DEVICE)
     classifier.apply(inplace_relu)
 
     def weights_init(m):
@@ -192,7 +195,7 @@ def main(args):
             points = points.data.numpy()
             points[:, :, :3] = provider.rotate_point_cloud_z(points[:, :, :3])
             points = torch.Tensor(points)
-            points, target = points.float().cuda(), target.long().cuda()
+            points, target = points.float().to(DEVICE), target.long().to(DEVICE)
             points = points.transpose(2, 1)
 
             seg_pred, trans_feat = classifier(points)
@@ -241,7 +244,7 @@ def main(args):
             for i, (points, target) in tqdm(enumerate(testDataLoader), total=len(testDataLoader), smoothing=0.9):
                 points = points.data.numpy()
                 points = torch.Tensor(points)
-                points, target = points.float().cuda(), target.long().cuda()
+                points, target = points.float().to(DEVICE), target.long().to(DEVICE)
                 points = points.transpose(2, 1)
 
                 seg_pred, trans_feat = classifier(points)
