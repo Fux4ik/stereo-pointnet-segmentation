@@ -112,3 +112,18 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Calibration images
+calib_images/
+
+# Dataset
+dataset/
+left/
+right/
+
+
+log/
+sparce_unet/log/
+*.pth
+*.npz
+sparce_unet/*.txt

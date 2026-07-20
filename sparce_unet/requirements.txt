@@ -1,0 +1,7 @@
+torch
+numpy
+pyyaml
+
+# Install the spconv wheel matching your CUDA version separately, e.g.:
+#   pip install spconv-cu121
+# Do not add a plain "spconv" line here -- you must pick the cuXXX variant.
